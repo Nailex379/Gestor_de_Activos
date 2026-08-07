@@ -1,0 +1,2 @@
+RewriteEngine On
+ErrorDocument 404 /Gestor_de_Activos/notfound.php
