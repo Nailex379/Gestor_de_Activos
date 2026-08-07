@@ -1,0 +1,1571 @@
+[04-12-2025 19:49:43] Iniciando proceso de backup
+[04-12-2025 19:49:43] Encontradas 9 tablas para exportar
+[04-12-2025 19:49:43] Tabla activos exportada (39 registros)
+[04-12-2025 19:49:43] Tabla activos_archivos exportada (21 registros)
+[04-12-2025 19:49:43] Tabla activos_desperfectos exportada (6 registros)
+[04-12-2025 19:49:43] Tabla cuentas_asociadas exportada (12 registros)
+[04-12-2025 19:49:43] Tabla desperfectos exportada (14 registros)
+[04-12-2025 19:49:43] Tabla tabletas exportada (2 registros)
+[04-12-2025 19:49:43] Tabla tipos_licencia exportada (15 registros)
+[04-12-2025 19:49:43] Tabla usuario_licencias exportada (52 registros)
+[04-12-2025 19:49:43] Tabla usuarios exportada (10 registros)
+[04-12-2025 19:49:43] ✓ Backup SQL creado: backup_gestor_activosdb_04-12-2025_19-49-43.sql (32907 bytes)
+[04-12-2025 19:49:43] Tabla activos exportada a CSV (39 registros)
+[04-12-2025 19:49:43] Tabla activos_archivos exportada a CSV (21 registros)
+[04-12-2025 19:49:43] Tabla activos_desperfectos exportada a CSV (6 registros)
+[04-12-2025 19:49:43] Tabla cuentas_asociadas exportada a CSV (12 registros)
+[04-12-2025 19:49:43] Tabla desperfectos exportada a CSV (14 registros)
+[04-12-2025 19:49:43] Tabla tabletas exportada a CSV (2 registros)
+[04-12-2025 19:49:43] Tabla tipos_licencia exportada a CSV (15 registros)
+[04-12-2025 19:49:43] Tabla usuario_licencias exportada a CSV (52 registros)
+[04-12-2025 19:49:43] Tabla usuarios exportada a CSV (10 registros)
+[04-12-2025 19:49:43] ✓ Backup CSV creado: backup_gestor_activosdb_04-12-2025_19-49-43.csv (18113 bytes)
+[04-12-2025 19:49:43] ✅ Proceso de backup completado con éxito
+[04-12-2025 19:50:12] Iniciando proceso de backup
+[04-12-2025 19:50:12] Encontradas 9 tablas para exportar
+[04-12-2025 19:50:12] Tabla activos exportada (39 registros)
+[04-12-2025 19:50:12] Tabla activos_archivos exportada (21 registros)
+[04-12-2025 19:50:12] Tabla activos_desperfectos exportada (6 registros)
+[04-12-2025 19:50:12] Tabla cuentas_asociadas exportada (12 registros)
+[04-12-2025 19:50:12] Tabla desperfectos exportada (14 registros)
+[04-12-2025 19:50:12] Tabla tabletas exportada (2 registros)
+[04-12-2025 19:50:12] Tabla tipos_licencia exportada (15 registros)
+[04-12-2025 19:50:12] Tabla usuario_licencias exportada (52 registros)
+[04-12-2025 19:50:12] Tabla usuarios exportada (10 registros)
+[04-12-2025 19:50:12] ✓ Backup SQL creado: backup_gestor_activosdb_04-12-2025_19-50-12.sql (32907 bytes)
+[04-12-2025 19:50:12] Tabla activos exportada a CSV (39 registros)
+[04-12-2025 19:50:12] Tabla activos_archivos exportada a CSV (21 registros)
+[04-12-2025 19:50:12] Tabla activos_desperfectos exportada a CSV (6 registros)
+[04-12-2025 19:50:12] Tabla cuentas_asociadas exportada a CSV (12 registros)
+[04-12-2025 19:50:12] Tabla desperfectos exportada a CSV (14 registros)
+[04-12-2025 19:50:12] Tabla tabletas exportada a CSV (2 registros)
+[04-12-2025 19:50:12] Tabla tipos_licencia exportada a CSV (15 registros)
+[04-12-2025 19:50:12] Tabla usuario_licencias exportada a CSV (52 registros)
+[04-12-2025 19:50:12] Tabla usuarios exportada a CSV (10 registros)
+[04-12-2025 19:50:12] ✓ Backup CSV creado: backup_gestor_activosdb_04-12-2025_19-50-12.csv (18113 bytes)
+[04-12-2025 19:50:12] ✅ Proceso de backup completado con éxito
+[04-12-2025 21:28:02] === INICIANDO BACKUP ===
+[04-12-2025 21:28:02] Encontradas 9 tablas para exportar
+[04-12-2025 21:28:02] Tabla 'activos' exportada (39 registros)
+[04-12-2025 21:28:02] Tabla 'activos_archivos' exportada (21 registros)
+[04-12-2025 21:28:02] Tabla 'activos_desperfectos' exportada (6 registros)
+[04-12-2025 21:28:02] Tabla 'cuentas_asociadas' exportada (12 registros)
+[04-12-2025 21:28:02] Tabla 'desperfectos' exportada (14 registros)
+[04-12-2025 21:28:02] Tabla 'tabletas' exportada (2 registros)
+[04-12-2025 21:28:02] Tabla 'tipos_licencia' exportada (15 registros)
+[04-12-2025 21:28:02] Tabla 'usuario_licencias' exportada (52 registros)
+[04-12-2025 21:28:02] Tabla 'usuarios' exportada (10 registros)
+[04-12-2025 21:28:02] ✓ SQL creado: backup_gestor_activosdb_04-12-2025_21-28-02.sql (30.14 KB)
+[04-12-2025 21:28:02] Tabla 'activos' exportada a CSV
+[04-12-2025 21:28:02] Tabla 'activos_archivos' exportada a CSV
+[04-12-2025 21:28:02] Tabla 'activos_desperfectos' exportada a CSV
+[04-12-2025 21:28:02] Tabla 'cuentas_asociadas' exportada a CSV
+[04-12-2025 21:28:02] Tabla 'desperfectos' exportada a CSV
+[04-12-2025 21:28:02] Tabla 'tabletas' exportada a CSV
+[04-12-2025 21:28:02] Tabla 'tipos_licencia' exportada a CSV
+[04-12-2025 21:28:02] Tabla 'usuario_licencias' exportada a CSV
+[04-12-2025 21:28:02] Tabla 'usuarios' exportada a CSV
+[04-12-2025 21:28:02] ✓ CSV creado: backup_gestor_activosdb_04-12-2025_21-28-02.csv (15.91 KB)
+[04-12-2025 21:28:02] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[04-12-2025 21:28:02] ================================
+
+[09-12-2025 13:59:35] === INICIANDO BACKUP ===
+[09-12-2025 13:59:35] Encontradas 9 tablas para exportar
+[09-12-2025 13:59:36] Tabla 'activos' exportada (39 registros)
+[09-12-2025 13:59:36] Tabla 'activos_archivos' exportada (21 registros)
+[09-12-2025 13:59:36] Tabla 'activos_desperfectos' exportada (6 registros)
+[09-12-2025 13:59:36] Tabla 'cuentas_asociadas' exportada (12 registros)
+[09-12-2025 13:59:36] Tabla 'desperfectos' exportada (14 registros)
+[09-12-2025 13:59:36] Tabla 'tabletas' exportada (2 registros)
+[09-12-2025 13:59:36] Tabla 'tipos_licencia' exportada (15 registros)
+[09-12-2025 13:59:36] Tabla 'usuario_licencias' exportada (52 registros)
+[09-12-2025 13:59:36] Tabla 'usuarios' exportada (10 registros)
+[09-12-2025 13:59:36] ✓ SQL creado: backup_gestor_activosdb_09-12-2025_13-59-35.sql (30.14 KB)
+[09-12-2025 13:59:36] Tabla 'activos' exportada a CSV
+[09-12-2025 13:59:36] Tabla 'activos_archivos' exportada a CSV
+[09-12-2025 13:59:36] Tabla 'activos_desperfectos' exportada a CSV
+[09-12-2025 13:59:36] Tabla 'cuentas_asociadas' exportada a CSV
+[09-12-2025 13:59:36] Tabla 'desperfectos' exportada a CSV
+[09-12-2025 13:59:36] Tabla 'tabletas' exportada a CSV
+[09-12-2025 13:59:36] Tabla 'tipos_licencia' exportada a CSV
+[09-12-2025 13:59:36] Tabla 'usuario_licencias' exportada a CSV
+[09-12-2025 13:59:36] Tabla 'usuarios' exportada a CSV
+[09-12-2025 13:59:36] ✓ CSV creado: backup_gestor_activosdb_09-12-2025_13-59-35.csv (15.91 KB)
+[09-12-2025 13:59:36] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[09-12-2025 13:59:36] ================================
+
+[05-01-2026 15:46:03] === INICIANDO BACKUP ===
+[05-01-2026 15:46:04] Encontradas 9 tablas para exportar
+[05-01-2026 15:46:04] Tabla 'activos' exportada (39 registros)
+[05-01-2026 15:46:04] Tabla 'activos_archivos' exportada (21 registros)
+[05-01-2026 15:46:04] Tabla 'activos_desperfectos' exportada (6 registros)
+[05-01-2026 15:46:04] Tabla 'cuentas_asociadas' exportada (12 registros)
+[05-01-2026 15:46:04] Tabla 'desperfectos' exportada (14 registros)
+[05-01-2026 15:46:04] Tabla 'tabletas' exportada (2 registros)
+[05-01-2026 15:46:04] Tabla 'tipos_licencia' exportada (15 registros)
+[05-01-2026 15:46:04] Tabla 'usuario_licencias' exportada (52 registros)
+[05-01-2026 15:46:04] Tabla 'usuarios' exportada (10 registros)
+[05-01-2026 15:46:04] ✓ SQL creado: backup_gestor_activosdb_05-01-2026_15-46-04.sql (30.14 KB)
+[05-01-2026 15:46:04] Tabla 'activos' exportada a CSV
+[05-01-2026 15:46:04] Tabla 'activos_archivos' exportada a CSV
+[05-01-2026 15:46:04] Tabla 'activos_desperfectos' exportada a CSV
+[05-01-2026 15:46:04] Tabla 'cuentas_asociadas' exportada a CSV
+[05-01-2026 15:46:04] Tabla 'desperfectos' exportada a CSV
+[05-01-2026 15:46:04] Tabla 'tabletas' exportada a CSV
+[05-01-2026 15:46:04] Tabla 'tipos_licencia' exportada a CSV
+[05-01-2026 15:46:04] Tabla 'usuario_licencias' exportada a CSV
+[05-01-2026 15:46:04] Tabla 'usuarios' exportada a CSV
+[05-01-2026 15:46:04] ✓ CSV creado: backup_gestor_activosdb_05-01-2026_15-46-04.csv (15.91 KB)
+[05-01-2026 15:46:04] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[05-01-2026 15:46:04] ================================
+
+[05-01-2026 15:52:16] === INICIANDO BACKUP ===
+[05-01-2026 15:52:17] Encontradas 9 tablas para exportar
+[05-01-2026 15:52:17] Tabla 'activos' exportada (39 registros)
+[05-01-2026 15:52:17] Tabla 'activos_archivos' exportada (21 registros)
+[05-01-2026 15:52:17] Tabla 'activos_desperfectos' exportada (6 registros)
+[05-01-2026 15:52:17] Tabla 'cuentas_asociadas' exportada (12 registros)
+[05-01-2026 15:52:17] Tabla 'desperfectos' exportada (14 registros)
+[05-01-2026 15:52:17] Tabla 'tabletas' exportada (2 registros)
+[05-01-2026 15:52:17] Tabla 'tipos_licencia' exportada (15 registros)
+[05-01-2026 15:52:17] Tabla 'usuario_licencias' exportada (52 registros)
+[05-01-2026 15:52:17] Tabla 'usuarios' exportada (10 registros)
+[05-01-2026 15:52:18] ✓ SQL creado: backup_gestor_activosdb_05-01-2026_15-52-17.sql (30.14 KB)
+[05-01-2026 15:52:18] Tabla 'activos' exportada a CSV
+[05-01-2026 15:52:18] Tabla 'activos_archivos' exportada a CSV
+[05-01-2026 15:52:18] Tabla 'activos_desperfectos' exportada a CSV
+[05-01-2026 15:52:18] Tabla 'cuentas_asociadas' exportada a CSV
+[05-01-2026 15:52:18] Tabla 'desperfectos' exportada a CSV
+[05-01-2026 15:52:18] Tabla 'tabletas' exportada a CSV
+[05-01-2026 15:52:18] Tabla 'tipos_licencia' exportada a CSV
+[05-01-2026 15:52:18] Tabla 'usuario_licencias' exportada a CSV
+[05-01-2026 15:52:18] Tabla 'usuarios' exportada a CSV
+[05-01-2026 15:52:18] ✓ CSV creado: backup_gestor_activosdb_05-01-2026_15-52-17.csv (15.91 KB)
+[05-01-2026 15:52:18] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[05-01-2026 15:52:18] ================================
+
+[06-01-2026 19:34:24] === INICIANDO BACKUP ===
+[06-01-2026 19:34:24] Encontradas 9 tablas para exportar
+[06-01-2026 19:34:24] Tabla 'activos' exportada (39 registros)
+[06-01-2026 19:34:24] Tabla 'activos_archivos' exportada (21 registros)
+[06-01-2026 19:34:24] Tabla 'activos_desperfectos' exportada (6 registros)
+[06-01-2026 19:34:24] Tabla 'cuentas_asociadas' exportada (12 registros)
+[06-01-2026 19:34:24] Tabla 'desperfectos' exportada (14 registros)
+[06-01-2026 19:34:24] Tabla 'tabletas' exportada (2 registros)
+[06-01-2026 19:34:24] Tabla 'tipos_licencia' exportada (15 registros)
+[06-01-2026 19:34:24] Tabla 'usuario_licencias' exportada (52 registros)
+[06-01-2026 19:34:24] Tabla 'usuarios' exportada (10 registros)
+[06-01-2026 19:34:24] ✓ SQL creado: backup_gestor_activosdb_06-01-2026_19-34-24.sql (30.14 KB)
+[06-01-2026 19:34:24] Tabla 'activos' exportada a CSV
+[06-01-2026 19:34:24] Tabla 'activos_archivos' exportada a CSV
+[06-01-2026 19:34:24] Tabla 'activos_desperfectos' exportada a CSV
+[06-01-2026 19:34:24] Tabla 'cuentas_asociadas' exportada a CSV
+[06-01-2026 19:34:24] Tabla 'desperfectos' exportada a CSV
+[06-01-2026 19:34:24] Tabla 'tabletas' exportada a CSV
+[06-01-2026 19:34:24] Tabla 'tipos_licencia' exportada a CSV
+[06-01-2026 19:34:24] Tabla 'usuario_licencias' exportada a CSV
+[06-01-2026 19:34:24] Tabla 'usuarios' exportada a CSV
+[06-01-2026 19:34:24] ✓ CSV creado: backup_gestor_activosdb_06-01-2026_19-34-24.csv (15.91 KB)
+[06-01-2026 19:34:24] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[06-01-2026 19:34:24] ================================
+
+[11-01-2026 16:17:38] === INICIANDO BACKUP ===
+[11-01-2026 16:17:39] Encontradas 9 tablas para exportar
+[11-01-2026 16:17:39] Tabla 'activos' exportada (39 registros)
+[11-01-2026 16:17:39] Tabla 'activos_archivos' exportada (21 registros)
+[11-01-2026 16:17:39] Tabla 'activos_desperfectos' exportada (6 registros)
+[11-01-2026 16:17:39] Tabla 'cuentas_asociadas' exportada (12 registros)
+[11-01-2026 16:17:39] Tabla 'desperfectos' exportada (14 registros)
+[11-01-2026 16:17:39] Tabla 'tabletas' exportada (2 registros)
+[11-01-2026 16:17:39] Tabla 'tipos_licencia' exportada (15 registros)
+[11-01-2026 16:17:39] Tabla 'usuario_licencias' exportada (52 registros)
+[11-01-2026 16:17:39] Tabla 'usuarios' exportada (10 registros)
+[11-01-2026 16:17:39] ✓ SQL creado: backup_gestor_activosdb_11-01-2026_16-17-38.sql (30.14 KB)
+[11-01-2026 16:17:39] Tabla 'activos' exportada a CSV
+[11-01-2026 16:17:39] Tabla 'activos_archivos' exportada a CSV
+[11-01-2026 16:17:39] Tabla 'activos_desperfectos' exportada a CSV
+[11-01-2026 16:17:39] Tabla 'cuentas_asociadas' exportada a CSV
+[11-01-2026 16:17:39] Tabla 'desperfectos' exportada a CSV
+[11-01-2026 16:17:39] Tabla 'tabletas' exportada a CSV
+[11-01-2026 16:17:39] Tabla 'tipos_licencia' exportada a CSV
+[11-01-2026 16:17:39] Tabla 'usuario_licencias' exportada a CSV
+[11-01-2026 16:17:39] Tabla 'usuarios' exportada a CSV
+[11-01-2026 16:17:39] ✓ CSV creado: backup_gestor_activosdb_11-01-2026_16-17-38.csv (15.91 KB)
+[11-01-2026 16:17:39] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[11-01-2026 16:17:39] ================================
+
+[13-01-2026 23:24:28] === INICIANDO BACKUP ===
+[13-01-2026 23:24:28] Encontradas 9 tablas para exportar
+[13-01-2026 23:24:28] Tabla 'activos' exportada (39 registros)
+[13-01-2026 23:24:28] Tabla 'activos_archivos' exportada (21 registros)
+[13-01-2026 23:24:28] Tabla 'activos_desperfectos' exportada (6 registros)
+[13-01-2026 23:24:28] Tabla 'cuentas_asociadas' exportada (12 registros)
+[13-01-2026 23:24:28] Tabla 'desperfectos' exportada (14 registros)
+[13-01-2026 23:24:28] Tabla 'tabletas' exportada (2 registros)
+[13-01-2026 23:24:28] Tabla 'tipos_licencia' exportada (15 registros)
+[13-01-2026 23:24:28] Tabla 'usuario_licencias' exportada (52 registros)
+[13-01-2026 23:24:28] Tabla 'usuarios' exportada (10 registros)
+[13-01-2026 23:24:28] ✓ SQL creado: backup_gestor_activosdb_13-01-2026_23-24-28.sql (30.14 KB)
+[13-01-2026 23:24:28] Tabla 'activos' exportada a CSV
+[13-01-2026 23:24:28] Tabla 'activos_archivos' exportada a CSV
+[13-01-2026 23:24:28] Tabla 'activos_desperfectos' exportada a CSV
+[13-01-2026 23:24:28] Tabla 'cuentas_asociadas' exportada a CSV
+[13-01-2026 23:24:28] Tabla 'desperfectos' exportada a CSV
+[13-01-2026 23:24:28] Tabla 'tabletas' exportada a CSV
+[13-01-2026 23:24:28] Tabla 'tipos_licencia' exportada a CSV
+[13-01-2026 23:24:28] Tabla 'usuario_licencias' exportada a CSV
+[13-01-2026 23:24:28] Tabla 'usuarios' exportada a CSV
+[13-01-2026 23:24:28] ✓ CSV creado: backup_gestor_activosdb_13-01-2026_23-24-28.csv (15.91 KB)
+[13-01-2026 23:24:28] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[13-01-2026 23:24:28] ================================
+
+[23-01-2026 16:06:21] === INICIANDO BACKUP ===
+[23-01-2026 16:06:21] Encontradas 9 tablas para exportar
+[23-01-2026 16:06:21] Tabla 'activos' exportada (39 registros)
+[23-01-2026 16:06:21] Tabla 'activos_archivos' exportada (21 registros)
+[23-01-2026 16:06:21] Tabla 'activos_desperfectos' exportada (6 registros)
+[23-01-2026 16:06:21] Tabla 'cuentas_asociadas' exportada (12 registros)
+[23-01-2026 16:06:21] Tabla 'desperfectos' exportada (14 registros)
+[23-01-2026 16:06:21] Tabla 'tabletas' exportada (2 registros)
+[23-01-2026 16:06:21] Tabla 'tipos_licencia' exportada (15 registros)
+[23-01-2026 16:06:21] Tabla 'usuario_licencias' exportada (52 registros)
+[23-01-2026 16:06:21] Tabla 'usuarios' exportada (10 registros)
+[23-01-2026 16:06:21] ✓ SQL creado: backup_gestor_activosdb_23-01-2026_16-06-21.sql (30.14 KB)
+[23-01-2026 16:06:21] Tabla 'activos' exportada a CSV
+[23-01-2026 16:06:21] Tabla 'activos_archivos' exportada a CSV
+[23-01-2026 16:06:21] Tabla 'activos_desperfectos' exportada a CSV
+[23-01-2026 16:06:21] Tabla 'cuentas_asociadas' exportada a CSV
+[23-01-2026 16:06:21] Tabla 'desperfectos' exportada a CSV
+[23-01-2026 16:06:21] Tabla 'tabletas' exportada a CSV
+[23-01-2026 16:06:21] Tabla 'tipos_licencia' exportada a CSV
+[23-01-2026 16:06:21] Tabla 'usuario_licencias' exportada a CSV
+[23-01-2026 16:06:21] Tabla 'usuarios' exportada a CSV
+[23-01-2026 16:06:21] ✓ CSV creado: backup_gestor_activosdb_23-01-2026_16-06-21.csv (15.91 KB)
+[23-01-2026 16:06:21] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[23-01-2026 16:06:21] ================================
+
+[25-01-2026 16:13:36] === INICIANDO BACKUP ===
+[25-01-2026 16:13:37] Encontradas 9 tablas para exportar
+[25-01-2026 16:13:37] Tabla 'activos' exportada (39 registros)
+[25-01-2026 16:13:37] Tabla 'activos_archivos' exportada (22 registros)
+[25-01-2026 16:13:37] Tabla 'activos_desperfectos' exportada (6 registros)
+[25-01-2026 16:13:37] Tabla 'cuentas_asociadas' exportada (12 registros)
+[25-01-2026 16:13:37] Tabla 'desperfectos' exportada (14 registros)
+[25-01-2026 16:13:37] Tabla 'tabletas' exportada (2 registros)
+[25-01-2026 16:13:37] Tabla 'tipos_licencia' exportada (15 registros)
+[25-01-2026 16:13:37] Tabla 'usuario_licencias' exportada (52 registros)
+[25-01-2026 16:13:37] Tabla 'usuarios' exportada (10 registros)
+[25-01-2026 16:13:37] ✓ SQL creado: backup_gestor_activosdb_25-01-2026_16-13-37.sql (30.34 KB)
+[25-01-2026 16:13:37] Tabla 'activos' exportada a CSV
+[25-01-2026 16:13:37] Tabla 'activos_archivos' exportada a CSV
+[25-01-2026 16:13:37] Tabla 'activos_desperfectos' exportada a CSV
+[25-01-2026 16:13:37] Tabla 'cuentas_asociadas' exportada a CSV
+[25-01-2026 16:13:37] Tabla 'desperfectos' exportada a CSV
+[25-01-2026 16:13:37] Tabla 'tabletas' exportada a CSV
+[25-01-2026 16:13:37] Tabla 'tipos_licencia' exportada a CSV
+[25-01-2026 16:13:37] Tabla 'usuario_licencias' exportada a CSV
+[25-01-2026 16:13:37] Tabla 'usuarios' exportada a CSV
+[25-01-2026 16:13:37] ✓ CSV creado: backup_gestor_activosdb_25-01-2026_16-13-37.csv (16.04 KB)
+[25-01-2026 16:13:37] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[25-01-2026 16:13:37] ================================
+
+[27-01-2026 18:46:01] === INICIANDO BACKUP ===
+[27-01-2026 18:46:01] Encontradas 9 tablas para exportar
+[27-01-2026 18:46:01] Tabla 'activos' exportada (39 registros)
+[27-01-2026 18:46:01] Tabla 'activos_archivos' exportada (22 registros)
+[27-01-2026 18:46:01] Tabla 'activos_desperfectos' exportada (6 registros)
+[27-01-2026 18:46:01] Tabla 'cuentas_asociadas' exportada (12 registros)
+[27-01-2026 18:46:01] Tabla 'desperfectos' exportada (14 registros)
+[27-01-2026 18:46:01] Tabla 'tabletas' exportada (2 registros)
+[27-01-2026 18:46:01] Tabla 'tipos_licencia' exportada (15 registros)
+[27-01-2026 18:46:01] Tabla 'usuario_licencias' exportada (52 registros)
+[27-01-2026 18:46:01] Tabla 'usuarios' exportada (10 registros)
+[27-01-2026 18:46:01] ✓ SQL creado: backup_gestor_activosdb_27-01-2026_18-46-01.sql (30.34 KB)
+[27-01-2026 18:46:01] Tabla 'activos' exportada a CSV
+[27-01-2026 18:46:01] Tabla 'activos_archivos' exportada a CSV
+[27-01-2026 18:46:01] Tabla 'activos_desperfectos' exportada a CSV
+[27-01-2026 18:46:01] Tabla 'cuentas_asociadas' exportada a CSV
+[27-01-2026 18:46:01] Tabla 'desperfectos' exportada a CSV
+[27-01-2026 18:46:01] Tabla 'tabletas' exportada a CSV
+[27-01-2026 18:46:01] Tabla 'tipos_licencia' exportada a CSV
+[27-01-2026 18:46:01] Tabla 'usuario_licencias' exportada a CSV
+[27-01-2026 18:46:01] Tabla 'usuarios' exportada a CSV
+[27-01-2026 18:46:01] ✓ CSV creado: backup_gestor_activosdb_27-01-2026_18-46-01.csv (16.04 KB)
+[27-01-2026 18:46:01] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[27-01-2026 18:46:01] ================================
+
+[01-02-2026 22:13:51] === INICIANDO BACKUP ===
+[01-02-2026 22:13:51] Encontradas 9 tablas para exportar
+[01-02-2026 22:13:51] Tabla 'activos' exportada (39 registros)
+[01-02-2026 22:13:51] Tabla 'activos_archivos' exportada (22 registros)
+[01-02-2026 22:13:51] Tabla 'activos_desperfectos' exportada (6 registros)
+[01-02-2026 22:13:51] Tabla 'cuentas_asociadas' exportada (12 registros)
+[01-02-2026 22:13:51] Tabla 'desperfectos' exportada (14 registros)
+[01-02-2026 22:13:51] Tabla 'tabletas' exportada (2 registros)
+[01-02-2026 22:13:51] Tabla 'tipos_licencia' exportada (15 registros)
+[01-02-2026 22:13:51] Tabla 'usuario_licencias' exportada (52 registros)
+[01-02-2026 22:13:51] Tabla 'usuarios' exportada (10 registros)
+[01-02-2026 22:13:51] ✓ SQL creado: backup_gestor_activosdb_01-02-2026_22-13-51.sql (30.34 KB)
+[01-02-2026 22:13:51] Tabla 'activos' exportada a CSV
+[01-02-2026 22:13:51] Tabla 'activos_archivos' exportada a CSV
+[01-02-2026 22:13:51] Tabla 'activos_desperfectos' exportada a CSV
+[01-02-2026 22:13:51] Tabla 'cuentas_asociadas' exportada a CSV
+[01-02-2026 22:13:51] Tabla 'desperfectos' exportada a CSV
+[01-02-2026 22:13:51] Tabla 'tabletas' exportada a CSV
+[01-02-2026 22:13:51] Tabla 'tipos_licencia' exportada a CSV
+[01-02-2026 22:13:51] Tabla 'usuario_licencias' exportada a CSV
+[01-02-2026 22:13:51] Tabla 'usuarios' exportada a CSV
+[01-02-2026 22:13:51] ✓ CSV creado: backup_gestor_activosdb_01-02-2026_22-13-51.csv (16.04 KB)
+[01-02-2026 22:13:51] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[01-02-2026 22:13:51] ================================
+
+[05-02-2026 16:02:33] === INICIANDO BACKUP ===
+[05-02-2026 16:02:33] Encontradas 9 tablas para exportar
+[05-02-2026 16:02:33] Tabla 'activos' exportada (39 registros)
+[05-02-2026 16:02:33] Tabla 'activos_archivos' exportada (22 registros)
+[05-02-2026 16:02:33] Tabla 'activos_desperfectos' exportada (6 registros)
+[05-02-2026 16:02:33] Tabla 'cuentas_asociadas' exportada (12 registros)
+[05-02-2026 16:02:33] Tabla 'desperfectos' exportada (14 registros)
+[05-02-2026 16:02:33] Tabla 'tabletas' exportada (2 registros)
+[05-02-2026 16:02:33] Tabla 'tipos_licencia' exportada (15 registros)
+[05-02-2026 16:02:33] Tabla 'usuario_licencias' exportada (52 registros)
+[05-02-2026 16:02:33] Tabla 'usuarios' exportada (10 registros)
+[05-02-2026 16:02:33] ✓ SQL creado: backup_gestor_activosdb_05-02-2026_16-02-33.sql (30.34 KB)
+[05-02-2026 16:02:33] Tabla 'activos' exportada a CSV
+[05-02-2026 16:02:33] Tabla 'activos_archivos' exportada a CSV
+[05-02-2026 16:02:33] Tabla 'activos_desperfectos' exportada a CSV
+[05-02-2026 16:02:33] Tabla 'cuentas_asociadas' exportada a CSV
+[05-02-2026 16:02:33] Tabla 'desperfectos' exportada a CSV
+[05-02-2026 16:02:33] Tabla 'tabletas' exportada a CSV
+[05-02-2026 16:02:33] Tabla 'tipos_licencia' exportada a CSV
+[05-02-2026 16:02:33] Tabla 'usuario_licencias' exportada a CSV
+[05-02-2026 16:02:33] Tabla 'usuarios' exportada a CSV
+[05-02-2026 16:02:33] ✓ CSV creado: backup_gestor_activosdb_05-02-2026_16-02-33.csv (16.04 KB)
+[05-02-2026 16:02:33] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[05-02-2026 16:02:33] ================================
+
+[05-02-2026 16:30:02] === INICIANDO BACKUP ===
+[05-02-2026 16:30:02] Encontradas 9 tablas para exportar
+[05-02-2026 16:30:02] Tabla 'activos' exportada (39 registros)
+[05-02-2026 16:30:02] Tabla 'activos_archivos' exportada (22 registros)
+[05-02-2026 16:30:02] Tabla 'activos_desperfectos' exportada (6 registros)
+[05-02-2026 16:30:02] Tabla 'cuentas_asociadas' exportada (12 registros)
+[05-02-2026 16:30:02] Tabla 'desperfectos' exportada (14 registros)
+[05-02-2026 16:30:02] Tabla 'tabletas' exportada (2 registros)
+[05-02-2026 16:30:02] Tabla 'tipos_licencia' exportada (15 registros)
+[05-02-2026 16:30:02] Tabla 'usuario_licencias' exportada (52 registros)
+[05-02-2026 16:30:02] Tabla 'usuarios' exportada (10 registros)
+[05-02-2026 16:30:02] ✓ SQL creado: backup_gestor_activosdb_05-02-2026_16-30-02.sql (30.34 KB)
+[05-02-2026 16:30:02] Tabla 'activos' exportada a CSV
+[05-02-2026 16:30:02] Tabla 'activos_archivos' exportada a CSV
+[05-02-2026 16:30:02] Tabla 'activos_desperfectos' exportada a CSV
+[05-02-2026 16:30:02] Tabla 'cuentas_asociadas' exportada a CSV
+[05-02-2026 16:30:02] Tabla 'desperfectos' exportada a CSV
+[05-02-2026 16:30:02] Tabla 'tabletas' exportada a CSV
+[05-02-2026 16:30:02] Tabla 'tipos_licencia' exportada a CSV
+[05-02-2026 16:30:02] Tabla 'usuario_licencias' exportada a CSV
+[05-02-2026 16:30:02] Tabla 'usuarios' exportada a CSV
+[05-02-2026 16:30:02] ✓ CSV creado: backup_gestor_activosdb_05-02-2026_16-30-02.csv (16.04 KB)
+[05-02-2026 16:30:02] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[05-02-2026 16:30:02] ================================
+
+[08-02-2026 22:43:32] === INICIANDO BACKUP ===
+[08-02-2026 22:43:32] Encontradas 9 tablas para exportar
+[08-02-2026 22:43:32] Tabla 'activos' exportada (39 registros)
+[08-02-2026 22:43:32] Tabla 'activos_archivos' exportada (22 registros)
+[08-02-2026 22:43:32] Tabla 'activos_desperfectos' exportada (6 registros)
+[08-02-2026 22:43:32] Tabla 'cuentas_asociadas' exportada (12 registros)
+[08-02-2026 22:43:32] Tabla 'desperfectos' exportada (14 registros)
+[08-02-2026 22:43:32] Tabla 'tabletas' exportada (2 registros)
+[08-02-2026 22:43:32] Tabla 'tipos_licencia' exportada (15 registros)
+[08-02-2026 22:43:32] Tabla 'usuario_licencias' exportada (52 registros)
+[08-02-2026 22:43:32] Tabla 'usuarios' exportada (10 registros)
+[08-02-2026 22:43:32] ✓ SQL creado: backup_gestor_activosdb_08-02-2026_22-43-32.sql (30.34 KB)
+[08-02-2026 22:43:32] Tabla 'activos' exportada a CSV
+[08-02-2026 22:43:32] Tabla 'activos_archivos' exportada a CSV
+[08-02-2026 22:43:32] Tabla 'activos_desperfectos' exportada a CSV
+[08-02-2026 22:43:32] Tabla 'cuentas_asociadas' exportada a CSV
+[08-02-2026 22:43:32] Tabla 'desperfectos' exportada a CSV
+[08-02-2026 22:43:32] Tabla 'tabletas' exportada a CSV
+[08-02-2026 22:43:32] Tabla 'tipos_licencia' exportada a CSV
+[08-02-2026 22:43:32] Tabla 'usuario_licencias' exportada a CSV
+[08-02-2026 22:43:32] Tabla 'usuarios' exportada a CSV
+[08-02-2026 22:43:32] ✓ CSV creado: backup_gestor_activosdb_08-02-2026_22-43-32.csv (16.04 KB)
+[08-02-2026 22:43:32] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[08-02-2026 22:43:32] ================================
+
+[14-02-2026 16:08:31] === INICIANDO BACKUP ===
+[14-02-2026 16:08:31] Encontradas 9 tablas para exportar
+[14-02-2026 16:08:31] Tabla 'activos' exportada (39 registros)
+[14-02-2026 16:08:31] Tabla 'activos_archivos' exportada (22 registros)
+[14-02-2026 16:08:31] Tabla 'activos_desperfectos' exportada (6 registros)
+[14-02-2026 16:08:31] Tabla 'cuentas_asociadas' exportada (12 registros)
+[14-02-2026 16:08:32] Tabla 'desperfectos' exportada (14 registros)
+[14-02-2026 16:08:32] Tabla 'tabletas' exportada (2 registros)
+[14-02-2026 16:08:32] Tabla 'tipos_licencia' exportada (15 registros)
+[14-02-2026 16:08:32] Tabla 'usuario_licencias' exportada (52 registros)
+[14-02-2026 16:08:32] Tabla 'usuarios' exportada (10 registros)
+[14-02-2026 16:08:32] ✓ SQL creado: backup_gestor_activosdb_14-02-2026_16-08-31.sql (30.34 KB)
+[14-02-2026 16:08:32] Tabla 'activos' exportada a CSV
+[14-02-2026 16:08:32] Tabla 'activos_archivos' exportada a CSV
+[14-02-2026 16:08:32] Tabla 'activos_desperfectos' exportada a CSV
+[14-02-2026 16:08:32] Tabla 'cuentas_asociadas' exportada a CSV
+[14-02-2026 16:08:32] Tabla 'desperfectos' exportada a CSV
+[14-02-2026 16:08:32] Tabla 'tabletas' exportada a CSV
+[14-02-2026 16:08:32] Tabla 'tipos_licencia' exportada a CSV
+[14-02-2026 16:08:32] Tabla 'usuario_licencias' exportada a CSV
+[14-02-2026 16:08:32] Tabla 'usuarios' exportada a CSV
+[14-02-2026 16:08:32] ✓ CSV creado: backup_gestor_activosdb_14-02-2026_16-08-31.csv (16.04 KB)
+[14-02-2026 16:08:32] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[14-02-2026 16:08:32] ================================
+
+[14-02-2026 16:30:03] === INICIANDO BACKUP ===
+[14-02-2026 16:30:03] Encontradas 9 tablas para exportar
+[14-02-2026 16:30:04] Tabla 'activos' exportada (39 registros)
+[14-02-2026 16:30:04] Tabla 'activos_archivos' exportada (22 registros)
+[14-02-2026 16:30:04] Tabla 'activos_desperfectos' exportada (6 registros)
+[14-02-2026 16:30:04] Tabla 'cuentas_asociadas' exportada (12 registros)
+[14-02-2026 16:30:04] Tabla 'desperfectos' exportada (14 registros)
+[14-02-2026 16:30:04] Tabla 'tabletas' exportada (2 registros)
+[14-02-2026 16:30:04] Tabla 'tipos_licencia' exportada (15 registros)
+[14-02-2026 16:30:04] Tabla 'usuario_licencias' exportada (52 registros)
+[14-02-2026 16:30:04] Tabla 'usuarios' exportada (10 registros)
+[14-02-2026 16:30:04] ✓ SQL creado: backup_gestor_activosdb_14-02-2026_16-30-03.sql (30.34 KB)
+[14-02-2026 16:30:04] Tabla 'activos' exportada a CSV
+[14-02-2026 16:30:04] Tabla 'activos_archivos' exportada a CSV
+[14-02-2026 16:30:04] Tabla 'activos_desperfectos' exportada a CSV
+[14-02-2026 16:30:04] Tabla 'cuentas_asociadas' exportada a CSV
+[14-02-2026 16:30:04] Tabla 'desperfectos' exportada a CSV
+[14-02-2026 16:30:04] Tabla 'tabletas' exportada a CSV
+[14-02-2026 16:30:04] Tabla 'tipos_licencia' exportada a CSV
+[14-02-2026 16:30:04] Tabla 'usuario_licencias' exportada a CSV
+[14-02-2026 16:30:04] Tabla 'usuarios' exportada a CSV
+[14-02-2026 16:30:04] ✓ CSV creado: backup_gestor_activosdb_14-02-2026_16-30-03.csv (16.04 KB)
+[14-02-2026 16:30:04] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[14-02-2026 16:30:04] ================================
+
+[17-02-2026 18:10:07] === INICIANDO BACKUP ===
+[17-02-2026 18:10:07] Encontradas 9 tablas para exportar
+[17-02-2026 18:10:08] Tabla 'activos' exportada (39 registros)
+[17-02-2026 18:10:08] Tabla 'activos_archivos' exportada (23 registros)
+[17-02-2026 18:10:08] Tabla 'activos_desperfectos' exportada (6 registros)
+[17-02-2026 18:10:08] Tabla 'cuentas_asociadas' exportada (12 registros)
+[17-02-2026 18:10:08] Tabla 'desperfectos' exportada (14 registros)
+[17-02-2026 18:10:08] Tabla 'tabletas' exportada (2 registros)
+[17-02-2026 18:10:08] Tabla 'tipos_licencia' exportada (15 registros)
+[17-02-2026 18:10:08] Tabla 'usuario_licencias' exportada (52 registros)
+[17-02-2026 18:10:08] Tabla 'usuarios' exportada (10 registros)
+[17-02-2026 18:10:08] ✓ SQL creado: backup_gestor_activosdb_17-02-2026_18-10-07.sql (30.53 KB)
+[17-02-2026 18:10:08] Tabla 'activos' exportada a CSV
+[17-02-2026 18:10:08] Tabla 'activos_archivos' exportada a CSV
+[17-02-2026 18:10:08] Tabla 'activos_desperfectos' exportada a CSV
+[17-02-2026 18:10:08] Tabla 'cuentas_asociadas' exportada a CSV
+[17-02-2026 18:10:08] Tabla 'desperfectos' exportada a CSV
+[17-02-2026 18:10:08] Tabla 'tabletas' exportada a CSV
+[17-02-2026 18:10:08] Tabla 'tipos_licencia' exportada a CSV
+[17-02-2026 18:10:08] Tabla 'usuario_licencias' exportada a CSV
+[17-02-2026 18:10:08] Tabla 'usuarios' exportada a CSV
+[17-02-2026 18:10:08] ✓ CSV creado: backup_gestor_activosdb_17-02-2026_18-10-07.csv (16.18 KB)
+[17-02-2026 18:10:08] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[17-02-2026 18:10:08] ================================
+
+[22-02-2026 16:16:48] === INICIANDO BACKUP ===
+[22-02-2026 16:16:48] Encontradas 9 tablas para exportar
+[22-02-2026 16:16:48] Tabla 'activos' exportada (39 registros)
+[22-02-2026 16:16:48] Tabla 'activos_archivos' exportada (23 registros)
+[22-02-2026 16:16:48] Tabla 'activos_desperfectos' exportada (6 registros)
+[22-02-2026 16:16:48] Tabla 'cuentas_asociadas' exportada (12 registros)
+[22-02-2026 16:16:48] Tabla 'desperfectos' exportada (14 registros)
+[22-02-2026 16:16:48] Tabla 'tabletas' exportada (2 registros)
+[22-02-2026 16:16:48] Tabla 'tipos_licencia' exportada (15 registros)
+[22-02-2026 16:16:48] Tabla 'usuario_licencias' exportada (52 registros)
+[22-02-2026 16:16:48] Tabla 'usuarios' exportada (10 registros)
+[22-02-2026 16:16:48] ✓ SQL creado: backup_gestor_activosdb_22-02-2026_16-16-48.sql (30.53 KB)
+[22-02-2026 16:16:48] Tabla 'activos' exportada a CSV
+[22-02-2026 16:16:48] Tabla 'activos_archivos' exportada a CSV
+[22-02-2026 16:16:48] Tabla 'activos_desperfectos' exportada a CSV
+[22-02-2026 16:16:48] Tabla 'cuentas_asociadas' exportada a CSV
+[22-02-2026 16:16:48] Tabla 'desperfectos' exportada a CSV
+[22-02-2026 16:16:48] Tabla 'tabletas' exportada a CSV
+[22-02-2026 16:16:48] Tabla 'tipos_licencia' exportada a CSV
+[22-02-2026 16:16:48] Tabla 'usuario_licencias' exportada a CSV
+[22-02-2026 16:16:48] Tabla 'usuarios' exportada a CSV
+[22-02-2026 16:16:48] ✓ CSV creado: backup_gestor_activosdb_22-02-2026_16-16-48.csv (16.18 KB)
+[22-02-2026 16:16:48] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[22-02-2026 16:16:48] ================================
+
+[27-02-2026 16:18:49] === INICIANDO BACKUP ===
+[27-02-2026 16:18:49] Encontradas 9 tablas para exportar
+[27-02-2026 16:18:49] Tabla 'activos' exportada (39 registros)
+[27-02-2026 16:18:49] Tabla 'activos_archivos' exportada (23 registros)
+[27-02-2026 16:18:49] Tabla 'activos_desperfectos' exportada (6 registros)
+[27-02-2026 16:18:49] Tabla 'cuentas_asociadas' exportada (12 registros)
+[27-02-2026 16:18:49] Tabla 'desperfectos' exportada (14 registros)
+[27-02-2026 16:18:49] Tabla 'tabletas' exportada (2 registros)
+[27-02-2026 16:18:49] Tabla 'tipos_licencia' exportada (15 registros)
+[27-02-2026 16:18:49] Tabla 'usuario_licencias' exportada (52 registros)
+[27-02-2026 16:18:49] Tabla 'usuarios' exportada (10 registros)
+[27-02-2026 16:18:49] ✓ SQL creado: backup_gestor_activosdb_27-02-2026_16-18-49.sql (30.53 KB)
+[27-02-2026 16:18:49] Tabla 'activos' exportada a CSV
+[27-02-2026 16:18:49] Tabla 'activos_archivos' exportada a CSV
+[27-02-2026 16:18:49] Tabla 'activos_desperfectos' exportada a CSV
+[27-02-2026 16:18:49] Tabla 'cuentas_asociadas' exportada a CSV
+[27-02-2026 16:18:49] Tabla 'desperfectos' exportada a CSV
+[27-02-2026 16:18:49] Tabla 'tabletas' exportada a CSV
+[27-02-2026 16:18:49] Tabla 'tipos_licencia' exportada a CSV
+[27-02-2026 16:18:49] Tabla 'usuario_licencias' exportada a CSV
+[27-02-2026 16:18:49] Tabla 'usuarios' exportada a CSV
+[27-02-2026 16:18:49] ✓ CSV creado: backup_gestor_activosdb_27-02-2026_16-18-49.csv (16.18 KB)
+[27-02-2026 16:18:49] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[27-02-2026 16:18:49] ================================
+
+[06-03-2026 15:31:00] === INICIANDO BACKUP ===
+[06-03-2026 15:31:00] Encontradas 9 tablas para exportar
+[06-03-2026 15:31:00] Tabla 'activos' exportada (39 registros)
+[06-03-2026 15:31:00] Tabla 'activos_archivos' exportada (23 registros)
+[06-03-2026 15:31:00] Tabla 'activos_desperfectos' exportada (6 registros)
+[06-03-2026 15:31:00] Tabla 'cuentas_asociadas' exportada (12 registros)
+[06-03-2026 15:31:00] Tabla 'desperfectos' exportada (14 registros)
+[06-03-2026 15:31:00] Tabla 'tabletas' exportada (2 registros)
+[06-03-2026 15:31:00] Tabla 'tipos_licencia' exportada (15 registros)
+[06-03-2026 15:31:00] Tabla 'usuario_licencias' exportada (52 registros)
+[06-03-2026 15:31:00] Tabla 'usuarios' exportada (10 registros)
+[06-03-2026 15:31:00] ✓ SQL creado: backup_gestor_activosdb_06-03-2026_15-31-00.sql (30.53 KB)
+[06-03-2026 15:31:00] Tabla 'activos' exportada a CSV
+[06-03-2026 15:31:00] Tabla 'activos_archivos' exportada a CSV
+[06-03-2026 15:31:00] Tabla 'activos_desperfectos' exportada a CSV
+[06-03-2026 15:31:00] Tabla 'cuentas_asociadas' exportada a CSV
+[06-03-2026 15:31:00] Tabla 'desperfectos' exportada a CSV
+[06-03-2026 15:31:00] Tabla 'tabletas' exportada a CSV
+[06-03-2026 15:31:00] Tabla 'tipos_licencia' exportada a CSV
+[06-03-2026 15:31:00] Tabla 'usuario_licencias' exportada a CSV
+[06-03-2026 15:31:00] Tabla 'usuarios' exportada a CSV
+[06-03-2026 15:31:00] ✓ CSV creado: backup_gestor_activosdb_06-03-2026_15-31-00.csv (16.18 KB)
+[06-03-2026 15:31:00] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[06-03-2026 15:31:00] ================================
+
+[09-03-2026 14:42:03] === INICIANDO BACKUP ===
+[09-03-2026 14:42:03] Encontradas 9 tablas para exportar
+[09-03-2026 14:42:03] Tabla 'activos' exportada (39 registros)
+[09-03-2026 14:42:03] Tabla 'activos_archivos' exportada (23 registros)
+[09-03-2026 14:42:03] Tabla 'activos_desperfectos' exportada (6 registros)
+[09-03-2026 14:42:03] Tabla 'cuentas_asociadas' exportada (12 registros)
+[09-03-2026 14:42:03] Tabla 'desperfectos' exportada (14 registros)
+[09-03-2026 14:42:03] Tabla 'tabletas' exportada (102 registros)
+[09-03-2026 14:42:03] Tabla 'tipos_licencia' exportada (15 registros)
+[09-03-2026 14:42:03] Tabla 'usuario_licencias' exportada (51 registros)
+[09-03-2026 14:42:03] Tabla 'usuarios' exportada (10 registros)
+[09-03-2026 14:42:03] ✓ SQL creado: backup_gestor_activosdb_09-03-2026_14-42-03.sql (48.78 KB)
+[09-03-2026 14:42:03] Tabla 'activos' exportada a CSV
+[09-03-2026 14:42:03] Tabla 'activos_archivos' exportada a CSV
+[09-03-2026 14:42:03] Tabla 'activos_desperfectos' exportada a CSV
+[09-03-2026 14:42:03] Tabla 'cuentas_asociadas' exportada a CSV
+[09-03-2026 14:42:03] Tabla 'desperfectos' exportada a CSV
+[09-03-2026 14:42:03] Tabla 'tabletas' exportada a CSV
+[09-03-2026 14:42:03] Tabla 'tipos_licencia' exportada a CSV
+[09-03-2026 14:42:03] Tabla 'usuario_licencias' exportada a CSV
+[09-03-2026 14:42:03] Tabla 'usuarios' exportada a CSV
+[09-03-2026 14:42:03] ✓ CSV creado: backup_gestor_activosdb_09-03-2026_14-42-03.csv (28.43 KB)
+[09-03-2026 14:42:03] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[09-03-2026 14:42:03] ================================
+
+[16-03-2026 14:55:48] === INICIANDO BACKUP ===
+[16-03-2026 14:55:48] Encontradas 9 tablas para exportar
+[16-03-2026 14:55:48] Tabla 'activos' exportada (39 registros)
+[16-03-2026 14:55:48] Tabla 'activos_archivos' exportada (23 registros)
+[16-03-2026 14:55:48] Tabla 'activos_desperfectos' exportada (6 registros)
+[16-03-2026 14:55:48] Tabla 'cuentas_asociadas' exportada (12 registros)
+[16-03-2026 14:55:48] Tabla 'desperfectos' exportada (14 registros)
+[16-03-2026 14:55:48] Tabla 'tabletas' exportada (102 registros)
+[16-03-2026 14:55:48] Tabla 'tipos_licencia' exportada (15 registros)
+[16-03-2026 14:55:48] Tabla 'usuario_licencias' exportada (51 registros)
+[16-03-2026 14:55:48] Tabla 'usuarios' exportada (10 registros)
+[16-03-2026 14:55:48] ✓ SQL creado: backup_gestor_activosdb_16-03-2026_14-55-48.sql (48.78 KB)
+[16-03-2026 14:55:48] Tabla 'activos' exportada a CSV
+[16-03-2026 14:55:48] Tabla 'activos_archivos' exportada a CSV
+[16-03-2026 14:55:48] Tabla 'activos_desperfectos' exportada a CSV
+[16-03-2026 14:55:48] Tabla 'cuentas_asociadas' exportada a CSV
+[16-03-2026 14:55:48] Tabla 'desperfectos' exportada a CSV
+[16-03-2026 14:55:48] Tabla 'tabletas' exportada a CSV
+[16-03-2026 14:55:48] Tabla 'tipos_licencia' exportada a CSV
+[16-03-2026 14:55:48] Tabla 'usuario_licencias' exportada a CSV
+[16-03-2026 14:55:48] Tabla 'usuarios' exportada a CSV
+[16-03-2026 14:55:48] ✓ CSV creado: backup_gestor_activosdb_16-03-2026_14-55-48.csv (28.43 KB)
+[16-03-2026 14:55:48] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[16-03-2026 14:55:48] ================================
+
+[19-03-2026 14:57:24] === INICIANDO BACKUP ===
+[19-03-2026 14:57:24] Encontradas 9 tablas para exportar
+[19-03-2026 14:57:24] Tabla 'activos' exportada (39 registros)
+[19-03-2026 14:57:24] Tabla 'activos_archivos' exportada (23 registros)
+[19-03-2026 14:57:24] Tabla 'activos_desperfectos' exportada (6 registros)
+[19-03-2026 14:57:24] Tabla 'cuentas_asociadas' exportada (12 registros)
+[19-03-2026 14:57:24] Tabla 'desperfectos' exportada (14 registros)
+[19-03-2026 14:57:24] Tabla 'tabletas' exportada (102 registros)
+[19-03-2026 14:57:24] Tabla 'tipos_licencia' exportada (15 registros)
+[19-03-2026 14:57:24] Tabla 'usuario_licencias' exportada (51 registros)
+[19-03-2026 14:57:24] Tabla 'usuarios' exportada (10 registros)
+[19-03-2026 14:57:24] ✓ SQL creado: backup_gestor_activosdb_19-03-2026_14-57-24.sql (48.78 KB)
+[19-03-2026 14:57:24] Tabla 'activos' exportada a CSV
+[19-03-2026 14:57:24] Tabla 'activos_archivos' exportada a CSV
+[19-03-2026 14:57:24] Tabla 'activos_desperfectos' exportada a CSV
+[19-03-2026 14:57:24] Tabla 'cuentas_asociadas' exportada a CSV
+[19-03-2026 14:57:24] Tabla 'desperfectos' exportada a CSV
+[19-03-2026 14:57:24] Tabla 'tabletas' exportada a CSV
+[19-03-2026 14:57:24] Tabla 'tipos_licencia' exportada a CSV
+[19-03-2026 14:57:24] Tabla 'usuario_licencias' exportada a CSV
+[19-03-2026 14:57:24] Tabla 'usuarios' exportada a CSV
+[19-03-2026 14:57:24] ✓ CSV creado: backup_gestor_activosdb_19-03-2026_14-57-24.csv (28.43 KB)
+[19-03-2026 14:57:24] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[19-03-2026 14:57:24] ================================
+
+[23-03-2026 22:44:40] === INICIANDO BACKUP ===
+[23-03-2026 22:44:40] Encontradas 9 tablas para exportar
+[23-03-2026 22:44:40] Tabla 'activos' exportada (39 registros)
+[23-03-2026 22:44:40] Tabla 'activos_archivos' exportada (23 registros)
+[23-03-2026 22:44:40] Tabla 'activos_desperfectos' exportada (6 registros)
+[23-03-2026 22:44:40] Tabla 'cuentas_asociadas' exportada (12 registros)
+[23-03-2026 22:44:40] Tabla 'desperfectos' exportada (14 registros)
+[23-03-2026 22:44:40] Tabla 'tabletas' exportada (102 registros)
+[23-03-2026 22:44:40] Tabla 'tipos_licencia' exportada (15 registros)
+[23-03-2026 22:44:40] Tabla 'usuario_licencias' exportada (51 registros)
+[23-03-2026 22:44:40] Tabla 'usuarios' exportada (10 registros)
+[23-03-2026 22:44:40] ✓ SQL creado: backup_gestor_activosdb_23-03-2026_22-44-40.sql (48.78 KB)
+[23-03-2026 22:44:40] Tabla 'activos' exportada a CSV
+[23-03-2026 22:44:40] Tabla 'activos_archivos' exportada a CSV
+[23-03-2026 22:44:40] Tabla 'activos_desperfectos' exportada a CSV
+[23-03-2026 22:44:40] Tabla 'cuentas_asociadas' exportada a CSV
+[23-03-2026 22:44:40] Tabla 'desperfectos' exportada a CSV
+[23-03-2026 22:44:40] Tabla 'tabletas' exportada a CSV
+[23-03-2026 22:44:40] Tabla 'tipos_licencia' exportada a CSV
+[23-03-2026 22:44:40] Tabla 'usuario_licencias' exportada a CSV
+[23-03-2026 22:44:40] Tabla 'usuarios' exportada a CSV
+[23-03-2026 22:44:40] ✓ CSV creado: backup_gestor_activosdb_23-03-2026_22-44-40.csv (28.43 KB)
+[23-03-2026 22:44:40] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[23-03-2026 22:44:40] ================================
+
+[30-03-2026 18:09:15] === INICIANDO BACKUP ===
+[30-03-2026 18:09:16] Encontradas 9 tablas para exportar
+[30-03-2026 18:09:16] Tabla 'activos' exportada (39 registros)
+[30-03-2026 18:09:16] Tabla 'activos_archivos' exportada (23 registros)
+[30-03-2026 18:09:16] Tabla 'activos_desperfectos' exportada (6 registros)
+[30-03-2026 18:09:16] Tabla 'cuentas_asociadas' exportada (12 registros)
+[30-03-2026 18:09:16] Tabla 'desperfectos' exportada (14 registros)
+[30-03-2026 18:09:16] Tabla 'tabletas' exportada (102 registros)
+[30-03-2026 18:09:16] Tabla 'tipos_licencia' exportada (15 registros)
+[30-03-2026 18:09:16] Tabla 'usuario_licencias' exportada (51 registros)
+[30-03-2026 18:09:16] Tabla 'usuarios' exportada (10 registros)
+[30-03-2026 18:09:16] ✓ SQL creado: backup_gestor_activosdb_30-03-2026_18-09-16.sql (48.78 KB)
+[30-03-2026 18:09:16] Tabla 'activos' exportada a CSV
+[30-03-2026 18:09:16] Tabla 'activos_archivos' exportada a CSV
+[30-03-2026 18:09:16] Tabla 'activos_desperfectos' exportada a CSV
+[30-03-2026 18:09:16] Tabla 'cuentas_asociadas' exportada a CSV
+[30-03-2026 18:09:16] Tabla 'desperfectos' exportada a CSV
+[30-03-2026 18:09:16] Tabla 'tabletas' exportada a CSV
+[30-03-2026 18:09:16] Tabla 'tipos_licencia' exportada a CSV
+[30-03-2026 18:09:16] Tabla 'usuario_licencias' exportada a CSV
+[30-03-2026 18:09:16] Tabla 'usuarios' exportada a CSV
+[30-03-2026 18:09:16] ✓ CSV creado: backup_gestor_activosdb_30-03-2026_18-09-16.csv (28.43 KB)
+[30-03-2026 18:09:16] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[30-03-2026 18:09:16] ================================
+
+[01-04-2026 17:46:14] === INICIANDO BACKUP ===
+[01-04-2026 17:46:14] Encontradas 9 tablas para exportar
+[01-04-2026 17:46:14] Tabla 'activos' exportada (39 registros)
+[01-04-2026 17:46:14] Tabla 'activos_archivos' exportada (23 registros)
+[01-04-2026 17:46:14] Tabla 'activos_desperfectos' exportada (6 registros)
+[01-04-2026 17:46:15] Tabla 'cuentas_asociadas' exportada (12 registros)
+[01-04-2026 17:46:15] Tabla 'desperfectos' exportada (14 registros)
+[01-04-2026 17:46:15] Tabla 'tabletas' exportada (102 registros)
+[01-04-2026 17:46:15] Tabla 'tipos_licencia' exportada (15 registros)
+[01-04-2026 17:46:15] Tabla 'usuario_licencias' exportada (51 registros)
+[01-04-2026 17:46:15] Tabla 'usuarios' exportada (10 registros)
+[01-04-2026 17:46:15] ✓ SQL creado: backup_gestor_activosdb_01-04-2026_17-46-14.sql (48.78 KB)
+[01-04-2026 17:46:15] Tabla 'activos' exportada a CSV
+[01-04-2026 17:46:15] Tabla 'activos_archivos' exportada a CSV
+[01-04-2026 17:46:15] Tabla 'activos_desperfectos' exportada a CSV
+[01-04-2026 17:46:15] Tabla 'cuentas_asociadas' exportada a CSV
+[01-04-2026 17:46:15] Tabla 'desperfectos' exportada a CSV
+[01-04-2026 17:46:15] Tabla 'tabletas' exportada a CSV
+[01-04-2026 17:46:15] Tabla 'tipos_licencia' exportada a CSV
+[01-04-2026 17:46:15] Tabla 'usuario_licencias' exportada a CSV
+[01-04-2026 17:46:15] Tabla 'usuarios' exportada a CSV
+[01-04-2026 17:46:15] ✓ CSV creado: backup_gestor_activosdb_01-04-2026_17-46-14.csv (28.43 KB)
+[01-04-2026 17:46:15] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[01-04-2026 17:46:15] ================================
+
+[09-04-2026 16:05:33] === INICIANDO BACKUP ===
+[09-04-2026 16:05:33] Encontradas 9 tablas para exportar
+[09-04-2026 16:05:33] Tabla 'activos' exportada (39 registros)
+[09-04-2026 16:05:33] Tabla 'activos_archivos' exportada (23 registros)
+[09-04-2026 16:05:33] Tabla 'activos_desperfectos' exportada (6 registros)
+[09-04-2026 16:05:33] Tabla 'cuentas_asociadas' exportada (12 registros)
+[09-04-2026 16:05:33] Tabla 'desperfectos' exportada (14 registros)
+[09-04-2026 16:05:33] Tabla 'tabletas' exportada (102 registros)
+[09-04-2026 16:05:33] Tabla 'tipos_licencia' exportada (15 registros)
+[09-04-2026 16:05:33] Tabla 'usuario_licencias' exportada (51 registros)
+[09-04-2026 16:05:33] Tabla 'usuarios' exportada (10 registros)
+[09-04-2026 16:05:33] ✓ SQL creado: backup_gestor_activosdb_09-04-2026_16-05-33.sql (48.78 KB)
+[09-04-2026 16:05:33] Tabla 'activos' exportada a CSV
+[09-04-2026 16:05:33] Tabla 'activos_archivos' exportada a CSV
+[09-04-2026 16:05:33] Tabla 'activos_desperfectos' exportada a CSV
+[09-04-2026 16:05:34] Tabla 'cuentas_asociadas' exportada a CSV
+[09-04-2026 16:05:34] Tabla 'desperfectos' exportada a CSV
+[09-04-2026 16:05:34] Tabla 'tabletas' exportada a CSV
+[09-04-2026 16:05:34] Tabla 'tipos_licencia' exportada a CSV
+[09-04-2026 16:05:34] Tabla 'usuario_licencias' exportada a CSV
+[09-04-2026 16:05:34] Tabla 'usuarios' exportada a CSV
+[09-04-2026 16:05:34] ✓ CSV creado: backup_gestor_activosdb_09-04-2026_16-05-33.csv (28.43 KB)
+[09-04-2026 16:05:34] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[09-04-2026 16:05:34] ================================
+
+[09-04-2026 23:52:09] === INICIANDO BACKUP ===
+[09-04-2026 23:52:09] Encontradas 9 tablas para exportar
+[09-04-2026 23:52:09] Tabla 'activos' exportada (39 registros)
+[09-04-2026 23:52:09] Tabla 'activos_archivos' exportada (23 registros)
+[09-04-2026 23:52:09] Tabla 'activos_desperfectos' exportada (6 registros)
+[09-04-2026 23:52:09] Tabla 'cuentas_asociadas' exportada (12 registros)
+[09-04-2026 23:52:09] Tabla 'desperfectos' exportada (14 registros)
+[09-04-2026 23:52:09] Tabla 'tabletas' exportada (102 registros)
+[09-04-2026 23:52:09] Tabla 'tipos_licencia' exportada (15 registros)
+[09-04-2026 23:52:09] Tabla 'usuario_licencias' exportada (51 registros)
+[09-04-2026 23:52:09] Tabla 'usuarios' exportada (10 registros)
+[09-04-2026 23:52:09] ✓ SQL creado: backup_gestor_activosdb_09-04-2026_23-52-09.sql (48.78 KB)
+[09-04-2026 23:52:09] Tabla 'activos' exportada a CSV
+[09-04-2026 23:52:09] Tabla 'activos_archivos' exportada a CSV
+[09-04-2026 23:52:09] Tabla 'activos_desperfectos' exportada a CSV
+[09-04-2026 23:52:09] Tabla 'cuentas_asociadas' exportada a CSV
+[09-04-2026 23:52:09] Tabla 'desperfectos' exportada a CSV
+[09-04-2026 23:52:09] Tabla 'tabletas' exportada a CSV
+[09-04-2026 23:52:09] Tabla 'tipos_licencia' exportada a CSV
+[09-04-2026 23:52:09] Tabla 'usuario_licencias' exportada a CSV
+[09-04-2026 23:52:09] Tabla 'usuarios' exportada a CSV
+[09-04-2026 23:52:09] ✓ CSV creado: backup_gestor_activosdb_09-04-2026_23-52-09.csv (28.43 KB)
+[09-04-2026 23:52:09] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[09-04-2026 23:52:09] ================================
+
+[15-04-2026 16:19:36] === INICIANDO BACKUP ===
+[15-04-2026 16:19:36] Encontradas 9 tablas para exportar
+[15-04-2026 16:19:37] Tabla 'activos' exportada (39 registros)
+[15-04-2026 16:19:37] Tabla 'activos_archivos' exportada (23 registros)
+[15-04-2026 16:19:37] Tabla 'activos_desperfectos' exportada (6 registros)
+[15-04-2026 16:19:37] Tabla 'cuentas_asociadas' exportada (12 registros)
+[15-04-2026 16:19:37] Tabla 'desperfectos' exportada (14 registros)
+[15-04-2026 16:19:37] Tabla 'tabletas' exportada (102 registros)
+[15-04-2026 16:19:37] Tabla 'tipos_licencia' exportada (15 registros)
+[15-04-2026 16:19:37] Tabla 'usuario_licencias' exportada (51 registros)
+[15-04-2026 16:19:37] Tabla 'usuarios' exportada (10 registros)
+[15-04-2026 16:19:37] ✓ SQL creado: backup_gestor_activosdb_15-04-2026_16-19-36.sql (48.78 KB)
+[15-04-2026 16:19:37] Tabla 'activos' exportada a CSV
+[15-04-2026 16:19:37] Tabla 'activos_archivos' exportada a CSV
+[15-04-2026 16:19:37] Tabla 'activos_desperfectos' exportada a CSV
+[15-04-2026 16:19:37] Tabla 'cuentas_asociadas' exportada a CSV
+[15-04-2026 16:19:37] Tabla 'desperfectos' exportada a CSV
+[15-04-2026 16:19:37] Tabla 'tabletas' exportada a CSV
+[15-04-2026 16:19:37] Tabla 'tipos_licencia' exportada a CSV
+[15-04-2026 16:19:37] Tabla 'usuario_licencias' exportada a CSV
+[15-04-2026 16:19:37] Tabla 'usuarios' exportada a CSV
+[15-04-2026 16:19:37] ✓ CSV creado: backup_gestor_activosdb_15-04-2026_16-19-36.csv (28.43 KB)
+[15-04-2026 16:19:37] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[15-04-2026 16:19:37] ================================
+
+[17-04-2026 16:00:24] === INICIANDO BACKUP ===
+[17-04-2026 16:00:24] Encontradas 9 tablas para exportar
+[17-04-2026 16:00:24] Tabla 'activos' exportada (39 registros)
+[17-04-2026 16:00:24] Tabla 'activos_archivos' exportada (23 registros)
+[17-04-2026 16:00:24] Tabla 'activos_desperfectos' exportada (6 registros)
+[17-04-2026 16:00:24] Tabla 'cuentas_asociadas' exportada (12 registros)
+[17-04-2026 16:00:24] Tabla 'desperfectos' exportada (14 registros)
+[17-04-2026 16:00:24] Tabla 'tabletas' exportada (102 registros)
+[17-04-2026 16:00:24] Tabla 'tipos_licencia' exportada (15 registros)
+[17-04-2026 16:00:24] Tabla 'usuario_licencias' exportada (51 registros)
+[17-04-2026 16:00:24] Tabla 'usuarios' exportada (10 registros)
+[17-04-2026 16:00:24] ✓ SQL creado: backup_gestor_activosdb_17-04-2026_16-00-24.sql (48.78 KB)
+[17-04-2026 16:00:24] Tabla 'activos' exportada a CSV
+[17-04-2026 16:00:24] Tabla 'activos_archivos' exportada a CSV
+[17-04-2026 16:00:24] Tabla 'activos_desperfectos' exportada a CSV
+[17-04-2026 16:00:24] Tabla 'cuentas_asociadas' exportada a CSV
+[17-04-2026 16:00:24] Tabla 'desperfectos' exportada a CSV
+[17-04-2026 16:00:24] Tabla 'tabletas' exportada a CSV
+[17-04-2026 16:00:24] Tabla 'tipos_licencia' exportada a CSV
+[17-04-2026 16:00:24] Tabla 'usuario_licencias' exportada a CSV
+[17-04-2026 16:00:24] Tabla 'usuarios' exportada a CSV
+[17-04-2026 16:00:24] ✓ CSV creado: backup_gestor_activosdb_17-04-2026_16-00-24.csv (28.43 KB)
+[17-04-2026 16:00:24] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[17-04-2026 16:00:24] ================================
+
+[20-04-2026 22:29:24] === INICIANDO BACKUP ===
+[20-04-2026 22:29:24] Encontradas 9 tablas para exportar
+[20-04-2026 22:29:24] Tabla 'activos' exportada (39 registros)
+[20-04-2026 22:29:24] Tabla 'activos_archivos' exportada (23 registros)
+[20-04-2026 22:29:24] Tabla 'activos_desperfectos' exportada (6 registros)
+[20-04-2026 22:29:24] Tabla 'cuentas_asociadas' exportada (12 registros)
+[20-04-2026 22:29:24] Tabla 'desperfectos' exportada (14 registros)
+[20-04-2026 22:29:24] Tabla 'tabletas' exportada (102 registros)
+[20-04-2026 22:29:24] Tabla 'tipos_licencia' exportada (15 registros)
+[20-04-2026 22:29:24] Tabla 'usuario_licencias' exportada (51 registros)
+[20-04-2026 22:29:24] Tabla 'usuarios' exportada (10 registros)
+[20-04-2026 22:29:24] ✓ SQL creado: backup_gestor_activosdb_20-04-2026_22-29-24.sql (48.78 KB)
+[20-04-2026 22:29:24] Tabla 'activos' exportada a CSV
+[20-04-2026 22:29:24] Tabla 'activos_archivos' exportada a CSV
+[20-04-2026 22:29:24] Tabla 'activos_desperfectos' exportada a CSV
+[20-04-2026 22:29:24] Tabla 'cuentas_asociadas' exportada a CSV
+[20-04-2026 22:29:24] Tabla 'desperfectos' exportada a CSV
+[20-04-2026 22:29:24] Tabla 'tabletas' exportada a CSV
+[20-04-2026 22:29:24] Tabla 'tipos_licencia' exportada a CSV
+[20-04-2026 22:29:24] Tabla 'usuario_licencias' exportada a CSV
+[20-04-2026 22:29:24] Tabla 'usuarios' exportada a CSV
+[20-04-2026 22:29:24] ✓ CSV creado: backup_gestor_activosdb_20-04-2026_22-29-24.csv (28.43 KB)
+[20-04-2026 22:29:24] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[20-04-2026 22:29:24] ================================
+
+[24-04-2026 16:09:20] === INICIANDO BACKUP ===
+[24-04-2026 16:09:20] Encontradas 9 tablas para exportar
+[24-04-2026 16:09:21] Tabla 'activos' exportada (39 registros)
+[24-04-2026 16:09:21] Tabla 'activos_archivos' exportada (23 registros)
+[24-04-2026 16:09:21] Tabla 'activos_desperfectos' exportada (6 registros)
+[24-04-2026 16:09:21] Tabla 'cuentas_asociadas' exportada (12 registros)
+[24-04-2026 16:09:21] Tabla 'desperfectos' exportada (14 registros)
+[24-04-2026 16:09:21] Tabla 'tabletas' exportada (102 registros)
+[24-04-2026 16:09:21] Tabla 'tipos_licencia' exportada (15 registros)
+[24-04-2026 16:09:21] Tabla 'usuario_licencias' exportada (51 registros)
+[24-04-2026 16:09:21] Tabla 'usuarios' exportada (10 registros)
+[24-04-2026 16:09:21] ✓ SQL creado: backup_gestor_activosdb_24-04-2026_16-09-20.sql (48.78 KB)
+[24-04-2026 16:09:21] Tabla 'activos' exportada a CSV
+[24-04-2026 16:09:21] Tabla 'activos_archivos' exportada a CSV
+[24-04-2026 16:09:21] Tabla 'activos_desperfectos' exportada a CSV
+[24-04-2026 16:09:21] Tabla 'cuentas_asociadas' exportada a CSV
+[24-04-2026 16:09:21] Tabla 'desperfectos' exportada a CSV
+[24-04-2026 16:09:21] Tabla 'tabletas' exportada a CSV
+[24-04-2026 16:09:21] Tabla 'tipos_licencia' exportada a CSV
+[24-04-2026 16:09:21] Tabla 'usuario_licencias' exportada a CSV
+[24-04-2026 16:09:21] Tabla 'usuarios' exportada a CSV
+[24-04-2026 16:09:21] ✓ CSV creado: backup_gestor_activosdb_24-04-2026_16-09-20.csv (28.43 KB)
+[24-04-2026 16:09:21] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[24-04-2026 16:09:21] ================================
+
+[25-04-2026 17:10:09] === INICIANDO BACKUP ===
+[25-04-2026 17:10:09] Encontradas 9 tablas para exportar
+[25-04-2026 17:10:09] Tabla 'activos' exportada (39 registros)
+[25-04-2026 17:10:09] Tabla 'activos_archivos' exportada (23 registros)
+[25-04-2026 17:10:09] Tabla 'activos_desperfectos' exportada (6 registros)
+[25-04-2026 17:10:09] Tabla 'cuentas_asociadas' exportada (12 registros)
+[25-04-2026 17:10:09] Tabla 'desperfectos' exportada (14 registros)
+[25-04-2026 17:10:09] Tabla 'tabletas' exportada (102 registros)
+[25-04-2026 17:10:09] Tabla 'tipos_licencia' exportada (15 registros)
+[25-04-2026 17:10:09] Tabla 'usuario_licencias' exportada (51 registros)
+[25-04-2026 17:10:09] Tabla 'usuarios' exportada (10 registros)
+[25-04-2026 17:10:09] ✓ SQL creado: backup_gestor_activosdb_25-04-2026_17-10-09.sql (48.78 KB)
+[25-04-2026 17:10:10] Tabla 'activos' exportada a CSV
+[25-04-2026 17:10:10] Tabla 'activos_archivos' exportada a CSV
+[25-04-2026 17:10:10] Tabla 'activos_desperfectos' exportada a CSV
+[25-04-2026 17:10:10] Tabla 'cuentas_asociadas' exportada a CSV
+[25-04-2026 17:10:10] Tabla 'desperfectos' exportada a CSV
+[25-04-2026 17:10:10] Tabla 'tabletas' exportada a CSV
+[25-04-2026 17:10:10] Tabla 'tipos_licencia' exportada a CSV
+[25-04-2026 17:10:10] Tabla 'usuario_licencias' exportada a CSV
+[25-04-2026 17:10:10] Tabla 'usuarios' exportada a CSV
+[25-04-2026 17:10:10] ✓ CSV creado: backup_gestor_activosdb_25-04-2026_17-10-09.csv (28.43 KB)
+[25-04-2026 17:10:10] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[25-04-2026 17:10:10] ================================
+
+[30-04-2026 19:17:08] === INICIANDO BACKUP ===
+[30-04-2026 19:17:09] Encontradas 9 tablas para exportar
+[30-04-2026 19:17:09] Tabla 'activos' exportada (39 registros)
+[30-04-2026 19:17:09] Tabla 'activos_archivos' exportada (23 registros)
+[30-04-2026 19:17:09] Tabla 'activos_desperfectos' exportada (6 registros)
+[30-04-2026 19:17:09] Tabla 'cuentas_asociadas' exportada (12 registros)
+[30-04-2026 19:17:09] Tabla 'desperfectos' exportada (14 registros)
+[30-04-2026 19:17:09] Tabla 'tabletas' exportada (102 registros)
+[30-04-2026 19:17:09] Tabla 'tipos_licencia' exportada (15 registros)
+[30-04-2026 19:17:09] Tabla 'usuario_licencias' exportada (51 registros)
+[30-04-2026 19:17:09] Tabla 'usuarios' exportada (10 registros)
+[30-04-2026 19:17:09] ✓ SQL creado: backup_gestor_activosdb_30-04-2026_19-17-09.sql (48.78 KB)
+[30-04-2026 19:17:10] Tabla 'activos' exportada a CSV
+[30-04-2026 19:17:10] Tabla 'activos_archivos' exportada a CSV
+[30-04-2026 19:17:10] Tabla 'activos_desperfectos' exportada a CSV
+[30-04-2026 19:17:10] Tabla 'cuentas_asociadas' exportada a CSV
+[30-04-2026 19:17:10] Tabla 'desperfectos' exportada a CSV
+[30-04-2026 19:17:10] Tabla 'tabletas' exportada a CSV
+[30-04-2026 19:17:10] Tabla 'tipos_licencia' exportada a CSV
+[30-04-2026 19:17:10] Tabla 'usuario_licencias' exportada a CSV
+[30-04-2026 19:17:10] Tabla 'usuarios' exportada a CSV
+[30-04-2026 19:17:10] ✓ CSV creado: backup_gestor_activosdb_30-04-2026_19-17-09.csv (28.43 KB)
+[30-04-2026 19:17:10] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[30-04-2026 19:17:10] ================================
+
+[04-05-2026 23:39:33] === INICIANDO BACKUP ===
+[04-05-2026 23:39:34] Encontradas 9 tablas para exportar
+[04-05-2026 23:39:34] Tabla 'activos' exportada (39 registros)
+[04-05-2026 23:39:34] Tabla 'activos_archivos' exportada (23 registros)
+[04-05-2026 23:39:34] Tabla 'activos_desperfectos' exportada (6 registros)
+[04-05-2026 23:39:34] Tabla 'cuentas_asociadas' exportada (12 registros)
+[04-05-2026 23:39:34] Tabla 'desperfectos' exportada (14 registros)
+[04-05-2026 23:39:34] Tabla 'tabletas' exportada (102 registros)
+[04-05-2026 23:39:34] Tabla 'tipos_licencia' exportada (15 registros)
+[04-05-2026 23:39:34] Tabla 'usuario_licencias' exportada (51 registros)
+[04-05-2026 23:39:34] Tabla 'usuarios' exportada (10 registros)
+[04-05-2026 23:39:34] ✓ SQL creado: backup_gestor_activosdb_04-05-2026_23-39-34.sql (48.78 KB)
+[04-05-2026 23:39:34] Tabla 'activos' exportada a CSV
+[04-05-2026 23:39:34] Tabla 'activos_archivos' exportada a CSV
+[04-05-2026 23:39:34] Tabla 'activos_desperfectos' exportada a CSV
+[04-05-2026 23:39:34] Tabla 'cuentas_asociadas' exportada a CSV
+[04-05-2026 23:39:34] Tabla 'desperfectos' exportada a CSV
+[04-05-2026 23:39:34] Tabla 'tabletas' exportada a CSV
+[04-05-2026 23:39:34] Tabla 'tipos_licencia' exportada a CSV
+[04-05-2026 23:39:34] Tabla 'usuario_licencias' exportada a CSV
+[04-05-2026 23:39:34] Tabla 'usuarios' exportada a CSV
+[04-05-2026 23:39:34] ✓ CSV creado: backup_gestor_activosdb_04-05-2026_23-39-34.csv (28.43 KB)
+[04-05-2026 23:39:34] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[04-05-2026 23:39:34] ================================
+
+[07-05-2026 17:46:14] === INICIANDO BACKUP ===
+[07-05-2026 17:46:14] Encontradas 9 tablas para exportar
+[07-05-2026 17:46:14] Tabla 'activos' exportada (39 registros)
+[07-05-2026 17:46:14] Tabla 'activos_archivos' exportada (23 registros)
+[07-05-2026 17:46:14] Tabla 'activos_desperfectos' exportada (6 registros)
+[07-05-2026 17:46:14] Tabla 'cuentas_asociadas' exportada (12 registros)
+[07-05-2026 17:46:14] Tabla 'desperfectos' exportada (14 registros)
+[07-05-2026 17:46:14] Tabla 'tabletas' exportada (102 registros)
+[07-05-2026 17:46:14] Tabla 'tipos_licencia' exportada (15 registros)
+[07-05-2026 17:46:14] Tabla 'usuario_licencias' exportada (51 registros)
+[07-05-2026 17:46:14] Tabla 'usuarios' exportada (10 registros)
+[07-05-2026 17:46:14] ✓ SQL creado: backup_gestor_activosdb_07-05-2026_17-46-14.sql (48.78 KB)
+[07-05-2026 17:46:14] Tabla 'activos' exportada a CSV
+[07-05-2026 17:46:14] Tabla 'activos_archivos' exportada a CSV
+[07-05-2026 17:46:14] Tabla 'activos_desperfectos' exportada a CSV
+[07-05-2026 17:46:14] Tabla 'cuentas_asociadas' exportada a CSV
+[07-05-2026 17:46:14] Tabla 'desperfectos' exportada a CSV
+[07-05-2026 17:46:14] Tabla 'tabletas' exportada a CSV
+[07-05-2026 17:46:14] Tabla 'tipos_licencia' exportada a CSV
+[07-05-2026 17:46:14] Tabla 'usuario_licencias' exportada a CSV
+[07-05-2026 17:46:14] Tabla 'usuarios' exportada a CSV
+[07-05-2026 17:46:14] ✓ CSV creado: backup_gestor_activosdb_07-05-2026_17-46-14.csv (28.43 KB)
+[07-05-2026 17:46:14] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[07-05-2026 17:46:14] ================================
+
+[13-05-2026 16:55:48] === INICIANDO BACKUP ===
+[13-05-2026 16:55:48] Encontradas 9 tablas para exportar
+[13-05-2026 16:55:48] Tabla 'activos' exportada (39 registros)
+[13-05-2026 16:55:48] Tabla 'activos_archivos' exportada (23 registros)
+[13-05-2026 16:55:48] Tabla 'activos_desperfectos' exportada (6 registros)
+[13-05-2026 16:55:48] Tabla 'cuentas_asociadas' exportada (12 registros)
+[13-05-2026 16:55:48] Tabla 'desperfectos' exportada (14 registros)
+[13-05-2026 16:55:48] Tabla 'tabletas' exportada (102 registros)
+[13-05-2026 16:55:48] Tabla 'tipos_licencia' exportada (15 registros)
+[13-05-2026 16:55:48] Tabla 'usuario_licencias' exportada (51 registros)
+[13-05-2026 16:55:48] Tabla 'usuarios' exportada (10 registros)
+[13-05-2026 16:55:48] ✓ SQL creado: backup_gestor_activosdb_13-05-2026_16-55-48.sql (48.78 KB)
+[13-05-2026 16:55:48] Tabla 'activos' exportada a CSV
+[13-05-2026 16:55:48] Tabla 'activos_archivos' exportada a CSV
+[13-05-2026 16:55:48] Tabla 'activos_desperfectos' exportada a CSV
+[13-05-2026 16:55:48] Tabla 'cuentas_asociadas' exportada a CSV
+[13-05-2026 16:55:48] Tabla 'desperfectos' exportada a CSV
+[13-05-2026 16:55:48] Tabla 'tabletas' exportada a CSV
+[13-05-2026 16:55:48] Tabla 'tipos_licencia' exportada a CSV
+[13-05-2026 16:55:48] Tabla 'usuario_licencias' exportada a CSV
+[13-05-2026 16:55:48] Tabla 'usuarios' exportada a CSV
+[13-05-2026 16:55:48] ✓ CSV creado: backup_gestor_activosdb_13-05-2026_16-55-48.csv (28.43 KB)
+[13-05-2026 16:55:48] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[13-05-2026 16:55:48] ================================
+
+[17-05-2026 16:17:24] === INICIANDO BACKUP ===
+[17-05-2026 16:17:24] Encontradas 9 tablas para exportar
+[17-05-2026 16:17:24] Tabla 'activos' exportada (39 registros)
+[17-05-2026 16:17:24] Tabla 'activos_archivos' exportada (23 registros)
+[17-05-2026 16:17:24] Tabla 'activos_desperfectos' exportada (6 registros)
+[17-05-2026 16:17:24] Tabla 'cuentas_asociadas' exportada (12 registros)
+[17-05-2026 16:17:24] Tabla 'desperfectos' exportada (14 registros)
+[17-05-2026 16:17:24] Tabla 'tabletas' exportada (102 registros)
+[17-05-2026 16:17:24] Tabla 'tipos_licencia' exportada (15 registros)
+[17-05-2026 16:17:24] Tabla 'usuario_licencias' exportada (51 registros)
+[17-05-2026 16:17:24] Tabla 'usuarios' exportada (10 registros)
+[17-05-2026 16:17:24] ✓ SQL creado: backup_gestor_activosdb_17-05-2026_16-17-24.sql (48.78 KB)
+[17-05-2026 16:17:24] Tabla 'activos' exportada a CSV
+[17-05-2026 16:17:24] Tabla 'activos_archivos' exportada a CSV
+[17-05-2026 16:17:24] Tabla 'activos_desperfectos' exportada a CSV
+[17-05-2026 16:17:24] Tabla 'cuentas_asociadas' exportada a CSV
+[17-05-2026 16:17:24] Tabla 'desperfectos' exportada a CSV
+[17-05-2026 16:17:24] Tabla 'tabletas' exportada a CSV
+[17-05-2026 16:17:24] Tabla 'tipos_licencia' exportada a CSV
+[17-05-2026 16:17:24] Tabla 'usuario_licencias' exportada a CSV
+[17-05-2026 16:17:24] Tabla 'usuarios' exportada a CSV
+[17-05-2026 16:17:24] ✓ CSV creado: backup_gestor_activosdb_17-05-2026_16-17-24.csv (28.43 KB)
+[17-05-2026 16:17:24] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[17-05-2026 16:17:24] ================================
+
+[25-05-2026 15:39:56] === INICIANDO BACKUP ===
+[25-05-2026 15:39:56] Encontradas 9 tablas para exportar
+[25-05-2026 15:39:56] Tabla 'activos' exportada (39 registros)
+[25-05-2026 15:39:56] Tabla 'activos_archivos' exportada (23 registros)
+[25-05-2026 15:39:56] Tabla 'activos_desperfectos' exportada (6 registros)
+[25-05-2026 15:39:56] Tabla 'cuentas_asociadas' exportada (12 registros)
+[25-05-2026 15:39:56] Tabla 'desperfectos' exportada (14 registros)
+[25-05-2026 15:39:56] Tabla 'tabletas' exportada (102 registros)
+[25-05-2026 15:39:56] Tabla 'tipos_licencia' exportada (15 registros)
+[25-05-2026 15:39:56] Tabla 'usuario_licencias' exportada (51 registros)
+[25-05-2026 15:39:56] Tabla 'usuarios' exportada (10 registros)
+[25-05-2026 15:39:56] ✓ SQL creado: backup_gestor_activosdb_25-05-2026_15-39-56.sql (48.78 KB)
+[25-05-2026 15:39:56] Tabla 'activos' exportada a CSV
+[25-05-2026 15:39:56] Tabla 'activos_archivos' exportada a CSV
+[25-05-2026 15:39:56] Tabla 'activos_desperfectos' exportada a CSV
+[25-05-2026 15:39:56] Tabla 'cuentas_asociadas' exportada a CSV
+[25-05-2026 15:39:56] Tabla 'desperfectos' exportada a CSV
+[25-05-2026 15:39:56] Tabla 'tabletas' exportada a CSV
+[25-05-2026 15:39:56] Tabla 'tipos_licencia' exportada a CSV
+[25-05-2026 15:39:56] Tabla 'usuario_licencias' exportada a CSV
+[25-05-2026 15:39:56] Tabla 'usuarios' exportada a CSV
+[25-05-2026 15:39:56] ✓ CSV creado: backup_gestor_activosdb_25-05-2026_15-39-56.csv (28.43 KB)
+[25-05-2026 15:39:56] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[25-05-2026 15:39:56] ================================
+
+[28-05-2026 22:21:32] === INICIANDO BACKUP ===
+[28-05-2026 22:21:32] Encontradas 9 tablas para exportar
+[28-05-2026 22:21:32] Tabla 'activos' exportada (39 registros)
+[28-05-2026 22:21:32] Tabla 'activos_archivos' exportada (23 registros)
+[28-05-2026 22:21:32] Tabla 'activos_desperfectos' exportada (6 registros)
+[28-05-2026 22:21:32] Tabla 'cuentas_asociadas' exportada (12 registros)
+[28-05-2026 22:21:32] Tabla 'desperfectos' exportada (14 registros)
+[28-05-2026 22:21:32] Tabla 'tabletas' exportada (102 registros)
+[28-05-2026 22:21:32] Tabla 'tipos_licencia' exportada (15 registros)
+[28-05-2026 22:21:32] Tabla 'usuario_licencias' exportada (51 registros)
+[28-05-2026 22:21:32] Tabla 'usuarios' exportada (10 registros)
+[28-05-2026 22:21:32] ✓ SQL creado: backup_gestor_activosdb_28-05-2026_22-21-32.sql (48.78 KB)
+[28-05-2026 22:21:32] Tabla 'activos' exportada a CSV
+[28-05-2026 22:21:32] Tabla 'activos_archivos' exportada a CSV
+[28-05-2026 22:21:32] Tabla 'activos_desperfectos' exportada a CSV
+[28-05-2026 22:21:32] Tabla 'cuentas_asociadas' exportada a CSV
+[28-05-2026 22:21:32] Tabla 'desperfectos' exportada a CSV
+[28-05-2026 22:21:32] Tabla 'tabletas' exportada a CSV
+[28-05-2026 22:21:32] Tabla 'tipos_licencia' exportada a CSV
+[28-05-2026 22:21:32] Tabla 'usuario_licencias' exportada a CSV
+[28-05-2026 22:21:32] Tabla 'usuarios' exportada a CSV
+[28-05-2026 22:21:32] ✓ CSV creado: backup_gestor_activosdb_28-05-2026_22-21-32.csv (28.43 KB)
+[28-05-2026 22:21:32] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[28-05-2026 22:21:32] ================================
+
+[31-05-2026 01:35:45] === INICIANDO BACKUP ===
+[31-05-2026 01:35:45] Encontradas 9 tablas para exportar
+[31-05-2026 01:35:46] Tabla 'activos' exportada (39 registros)
+[31-05-2026 01:35:46] Tabla 'activos_archivos' exportada (23 registros)
+[31-05-2026 01:35:46] Tabla 'activos_desperfectos' exportada (6 registros)
+[31-05-2026 01:35:46] Tabla 'cuentas_asociadas' exportada (12 registros)
+[31-05-2026 01:35:46] Tabla 'desperfectos' exportada (14 registros)
+[31-05-2026 01:35:46] Tabla 'tabletas' exportada (102 registros)
+[31-05-2026 01:35:46] Tabla 'tipos_licencia' exportada (15 registros)
+[31-05-2026 01:35:46] Tabla 'usuario_licencias' exportada (51 registros)
+[31-05-2026 01:35:46] Tabla 'usuarios' exportada (10 registros)
+[31-05-2026 01:35:46] ✓ SQL creado: backup_gestor_activosdb_31-05-2026_01-35-45.sql (48.78 KB)
+[31-05-2026 01:35:46] Tabla 'activos' exportada a CSV
+[31-05-2026 01:35:46] Tabla 'activos_archivos' exportada a CSV
+[31-05-2026 01:35:46] Tabla 'activos_desperfectos' exportada a CSV
+[31-05-2026 01:35:46] Tabla 'cuentas_asociadas' exportada a CSV
+[31-05-2026 01:35:46] Tabla 'desperfectos' exportada a CSV
+[31-05-2026 01:35:46] Tabla 'tabletas' exportada a CSV
+[31-05-2026 01:35:46] Tabla 'tipos_licencia' exportada a CSV
+[31-05-2026 01:35:46] Tabla 'usuario_licencias' exportada a CSV
+[31-05-2026 01:35:46] Tabla 'usuarios' exportada a CSV
+[31-05-2026 01:35:46] ✓ CSV creado: backup_gestor_activosdb_31-05-2026_01-35-45.csv (28.43 KB)
+[31-05-2026 01:35:46] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[31-05-2026 01:35:46] ================================
+
+[03-06-2026 15:45:23] === INICIANDO BACKUP ===
+[03-06-2026 15:45:24] Encontradas 9 tablas para exportar
+[03-06-2026 15:45:24] Tabla 'activos' exportada (39 registros)
+[03-06-2026 15:45:24] Tabla 'activos_archivos' exportada (23 registros)
+[03-06-2026 15:45:24] Tabla 'activos_desperfectos' exportada (6 registros)
+[03-06-2026 15:45:24] Tabla 'cuentas_asociadas' exportada (12 registros)
+[03-06-2026 15:45:24] Tabla 'desperfectos' exportada (14 registros)
+[03-06-2026 15:45:24] Tabla 'tabletas' exportada (102 registros)
+[03-06-2026 15:45:24] Tabla 'tipos_licencia' exportada (15 registros)
+[03-06-2026 15:45:24] Tabla 'usuario_licencias' exportada (51 registros)
+[03-06-2026 15:45:24] Tabla 'usuarios' exportada (10 registros)
+[03-06-2026 15:45:24] ✓ SQL creado: backup_gestor_activosdb_03-06-2026_15-45-24.sql (48.78 KB)
+[03-06-2026 15:45:24] Tabla 'activos' exportada a CSV
+[03-06-2026 15:45:24] Tabla 'activos_archivos' exportada a CSV
+[03-06-2026 15:45:24] Tabla 'activos_desperfectos' exportada a CSV
+[03-06-2026 15:45:24] Tabla 'cuentas_asociadas' exportada a CSV
+[03-06-2026 15:45:24] Tabla 'desperfectos' exportada a CSV
+[03-06-2026 15:45:24] Tabla 'tabletas' exportada a CSV
+[03-06-2026 15:45:24] Tabla 'tipos_licencia' exportada a CSV
+[03-06-2026 15:45:24] Tabla 'usuario_licencias' exportada a CSV
+[03-06-2026 15:45:24] Tabla 'usuarios' exportada a CSV
+[03-06-2026 15:45:24] ✓ CSV creado: backup_gestor_activosdb_03-06-2026_15-45-24.csv (28.43 KB)
+[03-06-2026 15:45:24] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[03-06-2026 15:45:24] ================================
+
+[05-06-2026 17:59:44] === INICIANDO BACKUP ===
+[05-06-2026 17:59:44] Encontradas 9 tablas para exportar
+[05-06-2026 17:59:44] Tabla 'activos' exportada (39 registros)
+[05-06-2026 17:59:44] Tabla 'activos_archivos' exportada (23 registros)
+[05-06-2026 17:59:44] Tabla 'activos_desperfectos' exportada (6 registros)
+[05-06-2026 17:59:44] Tabla 'cuentas_asociadas' exportada (12 registros)
+[05-06-2026 17:59:44] Tabla 'desperfectos' exportada (14 registros)
+[05-06-2026 17:59:44] Tabla 'tabletas' exportada (102 registros)
+[05-06-2026 17:59:44] Tabla 'tipos_licencia' exportada (15 registros)
+[05-06-2026 17:59:44] Tabla 'usuario_licencias' exportada (51 registros)
+[05-06-2026 17:59:44] Tabla 'usuarios' exportada (10 registros)
+[05-06-2026 17:59:44] ✓ SQL creado: backup_gestor_activosdb_05-06-2026_17-59-44.sql (48.78 KB)
+[05-06-2026 17:59:44] Tabla 'activos' exportada a CSV
+[05-06-2026 17:59:44] Tabla 'activos_archivos' exportada a CSV
+[05-06-2026 17:59:44] Tabla 'activos_desperfectos' exportada a CSV
+[05-06-2026 17:59:44] Tabla 'cuentas_asociadas' exportada a CSV
+[05-06-2026 17:59:44] Tabla 'desperfectos' exportada a CSV
+[05-06-2026 17:59:44] Tabla 'tabletas' exportada a CSV
+[05-06-2026 17:59:44] Tabla 'tipos_licencia' exportada a CSV
+[05-06-2026 17:59:44] Tabla 'usuario_licencias' exportada a CSV
+[05-06-2026 17:59:44] Tabla 'usuarios' exportada a CSV
+[05-06-2026 17:59:44] ✓ CSV creado: backup_gestor_activosdb_05-06-2026_17-59-44.csv (28.43 KB)
+[05-06-2026 17:59:44] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[05-06-2026 17:59:44] ================================
+
+[10-06-2026 16:50:05] === INICIANDO BACKUP ===
+[10-06-2026 16:50:05] Encontradas 9 tablas para exportar
+[10-06-2026 16:50:05] Tabla 'activos' exportada (39 registros)
+[10-06-2026 16:50:05] Tabla 'activos_archivos' exportada (23 registros)
+[10-06-2026 16:50:05] Tabla 'activos_desperfectos' exportada (6 registros)
+[10-06-2026 16:50:05] Tabla 'cuentas_asociadas' exportada (12 registros)
+[10-06-2026 16:50:05] Tabla 'desperfectos' exportada (14 registros)
+[10-06-2026 16:50:05] Tabla 'tabletas' exportada (102 registros)
+[10-06-2026 16:50:05] Tabla 'tipos_licencia' exportada (15 registros)
+[10-06-2026 16:50:05] Tabla 'usuario_licencias' exportada (51 registros)
+[10-06-2026 16:50:05] Tabla 'usuarios' exportada (10 registros)
+[10-06-2026 16:50:05] ✓ SQL creado: backup_gestor_activosdb_10-06-2026_16-50-05.sql (48.78 KB)
+[10-06-2026 16:50:05] Tabla 'activos' exportada a CSV
+[10-06-2026 16:50:05] Tabla 'activos_archivos' exportada a CSV
+[10-06-2026 16:50:05] Tabla 'activos_desperfectos' exportada a CSV
+[10-06-2026 16:50:05] Tabla 'cuentas_asociadas' exportada a CSV
+[10-06-2026 16:50:05] Tabla 'desperfectos' exportada a CSV
+[10-06-2026 16:50:05] Tabla 'tabletas' exportada a CSV
+[10-06-2026 16:50:05] Tabla 'tipos_licencia' exportada a CSV
+[10-06-2026 16:50:05] Tabla 'usuario_licencias' exportada a CSV
+[10-06-2026 16:50:05] Tabla 'usuarios' exportada a CSV
+[10-06-2026 16:50:05] ✓ CSV creado: backup_gestor_activosdb_10-06-2026_16-50-05.csv (28.43 KB)
+[10-06-2026 16:50:05] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[10-06-2026 16:50:05] ================================
+
+[11-06-2026 18:07:38] === INICIANDO BACKUP ===
+[11-06-2026 18:07:38] Encontradas 9 tablas para exportar
+[11-06-2026 18:07:38] Tabla 'activos' exportada (39 registros)
+[11-06-2026 18:07:38] Tabla 'activos_archivos' exportada (23 registros)
+[11-06-2026 18:07:38] Tabla 'activos_desperfectos' exportada (6 registros)
+[11-06-2026 18:07:38] Tabla 'cuentas_asociadas' exportada (12 registros)
+[11-06-2026 18:07:38] Tabla 'desperfectos' exportada (14 registros)
+[11-06-2026 18:07:38] Tabla 'tabletas' exportada (102 registros)
+[11-06-2026 18:07:38] Tabla 'tipos_licencia' exportada (15 registros)
+[11-06-2026 18:07:38] Tabla 'usuario_licencias' exportada (51 registros)
+[11-06-2026 18:07:38] Tabla 'usuarios' exportada (10 registros)
+[11-06-2026 18:07:38] ✓ SQL creado: backup_gestor_activosdb_11-06-2026_18-07-38.sql (48.78 KB)
+[11-06-2026 18:07:38] Tabla 'activos' exportada a CSV
+[11-06-2026 18:07:38] Tabla 'activos_archivos' exportada a CSV
+[11-06-2026 18:07:38] Tabla 'activos_desperfectos' exportada a CSV
+[11-06-2026 18:07:38] Tabla 'cuentas_asociadas' exportada a CSV
+[11-06-2026 18:07:38] Tabla 'desperfectos' exportada a CSV
+[11-06-2026 18:07:38] Tabla 'tabletas' exportada a CSV
+[11-06-2026 18:07:38] Tabla 'tipos_licencia' exportada a CSV
+[11-06-2026 18:07:38] Tabla 'usuario_licencias' exportada a CSV
+[11-06-2026 18:07:38] Tabla 'usuarios' exportada a CSV
+[11-06-2026 18:07:38] ✓ CSV creado: backup_gestor_activosdb_11-06-2026_18-07-38.csv (28.43 KB)
+[11-06-2026 18:07:38] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[11-06-2026 18:07:38] ================================
+
+[15-06-2026 15:59:20] === INICIANDO BACKUP ===
+[15-06-2026 15:59:20] Encontradas 9 tablas para exportar
+[15-06-2026 15:59:20] Tabla 'activos' exportada (39 registros)
+[15-06-2026 15:59:20] Tabla 'activos_archivos' exportada (23 registros)
+[15-06-2026 15:59:20] Tabla 'activos_desperfectos' exportada (6 registros)
+[15-06-2026 15:59:20] Tabla 'cuentas_asociadas' exportada (12 registros)
+[15-06-2026 15:59:20] Tabla 'desperfectos' exportada (14 registros)
+[15-06-2026 15:59:20] Tabla 'tabletas' exportada (102 registros)
+[15-06-2026 15:59:20] Tabla 'tipos_licencia' exportada (15 registros)
+[15-06-2026 15:59:20] Tabla 'usuario_licencias' exportada (51 registros)
+[15-06-2026 15:59:20] Tabla 'usuarios' exportada (10 registros)
+[15-06-2026 15:59:20] ✓ SQL creado: backup_gestor_activosdb_15-06-2026_15-59-20.sql (48.78 KB)
+[15-06-2026 15:59:20] Tabla 'activos' exportada a CSV
+[15-06-2026 15:59:20] Tabla 'activos_archivos' exportada a CSV
+[15-06-2026 15:59:20] Tabla 'activos_desperfectos' exportada a CSV
+[15-06-2026 15:59:20] Tabla 'cuentas_asociadas' exportada a CSV
+[15-06-2026 15:59:20] Tabla 'desperfectos' exportada a CSV
+[15-06-2026 15:59:20] Tabla 'tabletas' exportada a CSV
+[15-06-2026 15:59:20] Tabla 'tipos_licencia' exportada a CSV
+[15-06-2026 15:59:20] Tabla 'usuario_licencias' exportada a CSV
+[15-06-2026 15:59:20] Tabla 'usuarios' exportada a CSV
+[15-06-2026 15:59:20] ✓ CSV creado: backup_gestor_activosdb_15-06-2026_15-59-20.csv (28.43 KB)
+[15-06-2026 15:59:20] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[15-06-2026 15:59:20] ================================
+
+[18-06-2026 17:46:13] === INICIANDO BACKUP ===
+[18-06-2026 17:46:14] Encontradas 9 tablas para exportar
+[18-06-2026 17:46:14] Tabla 'activos' exportada (39 registros)
+[18-06-2026 17:46:14] Tabla 'activos_archivos' exportada (23 registros)
+[18-06-2026 17:46:14] Tabla 'activos_desperfectos' exportada (6 registros)
+[18-06-2026 17:46:14] Tabla 'cuentas_asociadas' exportada (12 registros)
+[18-06-2026 17:46:14] Tabla 'desperfectos' exportada (14 registros)
+[18-06-2026 17:46:14] Tabla 'tabletas' exportada (102 registros)
+[18-06-2026 17:46:14] Tabla 'tipos_licencia' exportada (15 registros)
+[18-06-2026 17:46:14] Tabla 'usuario_licencias' exportada (51 registros)
+[18-06-2026 17:46:14] Tabla 'usuarios' exportada (10 registros)
+[18-06-2026 17:46:14] ✓ SQL creado: backup_gestor_activosdb_18-06-2026_17-46-14.sql (48.78 KB)
+[18-06-2026 17:46:14] Tabla 'activos' exportada a CSV
+[18-06-2026 17:46:14] Tabla 'activos_archivos' exportada a CSV
+[18-06-2026 17:46:14] Tabla 'activos_desperfectos' exportada a CSV
+[18-06-2026 17:46:14] Tabla 'cuentas_asociadas' exportada a CSV
+[18-06-2026 17:46:14] Tabla 'desperfectos' exportada a CSV
+[18-06-2026 17:46:14] Tabla 'tabletas' exportada a CSV
+[18-06-2026 17:46:14] Tabla 'tipos_licencia' exportada a CSV
+[18-06-2026 17:46:14] Tabla 'usuario_licencias' exportada a CSV
+[18-06-2026 17:46:14] Tabla 'usuarios' exportada a CSV
+[18-06-2026 17:46:14] ✓ CSV creado: backup_gestor_activosdb_18-06-2026_17-46-14.csv (28.43 KB)
+[18-06-2026 17:46:14] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[18-06-2026 17:46:14] ================================
+
+[22-06-2026 16:02:13] === INICIANDO BACKUP ===
+[22-06-2026 16:02:13] Encontradas 9 tablas para exportar
+[22-06-2026 16:02:16] Tabla 'activos' exportada (39 registros)
+[22-06-2026 16:02:16] Tabla 'activos_archivos' exportada (23 registros)
+[22-06-2026 16:02:16] Tabla 'activos_desperfectos' exportada (6 registros)
+[22-06-2026 16:02:16] Tabla 'cuentas_asociadas' exportada (12 registros)
+[22-06-2026 16:02:16] Tabla 'desperfectos' exportada (14 registros)
+[22-06-2026 16:02:16] Tabla 'tabletas' exportada (102 registros)
+[22-06-2026 16:02:16] Tabla 'tipos_licencia' exportada (15 registros)
+[22-06-2026 16:02:16] Tabla 'usuario_licencias' exportada (51 registros)
+[22-06-2026 16:02:16] Tabla 'usuarios' exportada (10 registros)
+[22-06-2026 16:02:16] ✓ SQL creado: backup_gestor_activosdb_22-06-2026_16-02-13.sql (48.78 KB)
+[22-06-2026 16:02:16] Tabla 'activos' exportada a CSV
+[22-06-2026 16:02:16] Tabla 'activos_archivos' exportada a CSV
+[22-06-2026 16:02:16] Tabla 'activos_desperfectos' exportada a CSV
+[22-06-2026 16:02:16] Tabla 'cuentas_asociadas' exportada a CSV
+[22-06-2026 16:02:16] Tabla 'desperfectos' exportada a CSV
+[22-06-2026 16:02:16] Tabla 'tabletas' exportada a CSV
+[22-06-2026 16:02:16] Tabla 'tipos_licencia' exportada a CSV
+[22-06-2026 16:02:16] Tabla 'usuario_licencias' exportada a CSV
+[22-06-2026 16:02:16] Tabla 'usuarios' exportada a CSV
+[22-06-2026 16:02:16] ✓ CSV creado: backup_gestor_activosdb_22-06-2026_16-02-13.csv (28.43 KB)
+[22-06-2026 16:02:16] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[22-06-2026 16:02:16] ================================
+
+[26-06-2026 16:29:24] === INICIANDO BACKUP ===
+[26-06-2026 16:29:24] Encontradas 9 tablas para exportar
+[26-06-2026 16:29:24] Tabla 'activos' exportada (39 registros)
+[26-06-2026 16:29:24] Tabla 'activos_archivos' exportada (23 registros)
+[26-06-2026 16:29:24] Tabla 'activos_desperfectos' exportada (6 registros)
+[26-06-2026 16:29:24] Tabla 'cuentas_asociadas' exportada (12 registros)
+[26-06-2026 16:29:24] Tabla 'desperfectos' exportada (14 registros)
+[26-06-2026 16:29:24] Tabla 'tabletas' exportada (103 registros)
+[26-06-2026 16:29:24] Tabla 'tipos_licencia' exportada (15 registros)
+[26-06-2026 16:29:24] Tabla 'usuario_licencias' exportada (51 registros)
+[26-06-2026 16:29:24] Tabla 'usuarios' exportada (10 registros)
+[26-06-2026 16:29:24] ✓ SQL creado: backup_gestor_activosdb_26-06-2026_16-29-24.sql (48.97 KB)
+[26-06-2026 16:29:24] Tabla 'activos' exportada a CSV
+[26-06-2026 16:29:24] Tabla 'activos_archivos' exportada a CSV
+[26-06-2026 16:29:24] Tabla 'activos_desperfectos' exportada a CSV
+[26-06-2026 16:29:24] Tabla 'cuentas_asociadas' exportada a CSV
+[26-06-2026 16:29:24] Tabla 'desperfectos' exportada a CSV
+[26-06-2026 16:29:24] Tabla 'tabletas' exportada a CSV
+[26-06-2026 16:29:24] Tabla 'tipos_licencia' exportada a CSV
+[26-06-2026 16:29:24] Tabla 'usuario_licencias' exportada a CSV
+[26-06-2026 16:29:24] Tabla 'usuarios' exportada a CSV
+[26-06-2026 16:29:24] ✓ CSV creado: backup_gestor_activosdb_26-06-2026_16-29-24.csv (28.56 KB)
+[26-06-2026 16:29:24] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[26-06-2026 16:29:24] ================================
+
+[28-06-2026 21:25:42] === INICIANDO BACKUP ===
+[28-06-2026 21:25:42] Encontradas 9 tablas para exportar
+[28-06-2026 21:25:42] Tabla 'activos' exportada (39 registros)
+[28-06-2026 21:25:42] Tabla 'activos_archivos' exportada (23 registros)
+[28-06-2026 21:25:42] Tabla 'activos_desperfectos' exportada (6 registros)
+[28-06-2026 21:25:42] Tabla 'cuentas_asociadas' exportada (12 registros)
+[28-06-2026 21:25:42] Tabla 'desperfectos' exportada (14 registros)
+[28-06-2026 21:25:42] Tabla 'tabletas' exportada (103 registros)
+[28-06-2026 21:25:42] Tabla 'tipos_licencia' exportada (15 registros)
+[28-06-2026 21:25:42] Tabla 'usuario_licencias' exportada (51 registros)
+[28-06-2026 21:25:42] Tabla 'usuarios' exportada (10 registros)
+[28-06-2026 21:25:42] ✓ SQL creado: backup_gestor_activosdb_28-06-2026_21-25-42.sql (48.97 KB)
+[28-06-2026 21:25:42] Tabla 'activos' exportada a CSV
+[28-06-2026 21:25:42] Tabla 'activos_archivos' exportada a CSV
+[28-06-2026 21:25:42] Tabla 'activos_desperfectos' exportada a CSV
+[28-06-2026 21:25:42] Tabla 'cuentas_asociadas' exportada a CSV
+[28-06-2026 21:25:42] Tabla 'desperfectos' exportada a CSV
+[28-06-2026 21:25:42] Tabla 'tabletas' exportada a CSV
+[28-06-2026 21:25:42] Tabla 'tipos_licencia' exportada a CSV
+[28-06-2026 21:25:42] Tabla 'usuario_licencias' exportada a CSV
+[28-06-2026 21:25:42] Tabla 'usuarios' exportada a CSV
+[28-06-2026 21:25:42] ✓ CSV creado: backup_gestor_activosdb_28-06-2026_21-25-42.csv (28.56 KB)
+[28-06-2026 21:25:42] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[28-06-2026 21:25:42] ================================
+
+[02-07-2026 16:22:55] === INICIANDO BACKUP ===
+[02-07-2026 16:22:55] Encontradas 9 tablas para exportar
+[02-07-2026 16:22:55] Tabla 'activos' exportada (39 registros)
+[02-07-2026 16:22:55] Tabla 'activos_archivos' exportada (23 registros)
+[02-07-2026 16:22:55] Tabla 'activos_desperfectos' exportada (6 registros)
+[02-07-2026 16:22:55] Tabla 'cuentas_asociadas' exportada (12 registros)
+[02-07-2026 16:22:55] Tabla 'desperfectos' exportada (14 registros)
+[02-07-2026 16:22:55] Tabla 'tabletas' exportada (103 registros)
+[02-07-2026 16:22:55] Tabla 'tipos_licencia' exportada (15 registros)
+[02-07-2026 16:22:55] Tabla 'usuario_licencias' exportada (51 registros)
+[02-07-2026 16:22:55] Tabla 'usuarios' exportada (10 registros)
+[02-07-2026 16:22:56] ✓ SQL creado: backup_gestor_activosdb_02-07-2026_16-22-55.sql (48.97 KB)
+[02-07-2026 16:22:56] Tabla 'activos' exportada a CSV
+[02-07-2026 16:22:56] Tabla 'activos_archivos' exportada a CSV
+[02-07-2026 16:22:56] Tabla 'activos_desperfectos' exportada a CSV
+[02-07-2026 16:22:56] Tabla 'cuentas_asociadas' exportada a CSV
+[02-07-2026 16:22:56] Tabla 'desperfectos' exportada a CSV
+[02-07-2026 16:22:56] Tabla 'tabletas' exportada a CSV
+[02-07-2026 16:22:56] Tabla 'tipos_licencia' exportada a CSV
+[02-07-2026 16:22:56] Tabla 'usuario_licencias' exportada a CSV
+[02-07-2026 16:22:56] Tabla 'usuarios' exportada a CSV
+[02-07-2026 16:22:56] ✓ CSV creado: backup_gestor_activosdb_02-07-2026_16-22-55.csv (28.56 KB)
+[02-07-2026 16:22:56] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[02-07-2026 16:22:56] ================================
+
+[02-07-2026 17:30:02] === INICIANDO BACKUP ===
+[02-07-2026 17:30:02] Encontradas 9 tablas para exportar
+[02-07-2026 17:30:02] Tabla 'activos' exportada (39 registros)
+[02-07-2026 17:30:02] Tabla 'activos_archivos' exportada (23 registros)
+[02-07-2026 17:30:02] Tabla 'activos_desperfectos' exportada (6 registros)
+[02-07-2026 17:30:02] Tabla 'cuentas_asociadas' exportada (12 registros)
+[02-07-2026 17:30:02] Tabla 'desperfectos' exportada (14 registros)
+[02-07-2026 17:30:02] Tabla 'tabletas' exportada (103 registros)
+[02-07-2026 17:30:02] Tabla 'tipos_licencia' exportada (15 registros)
+[02-07-2026 17:30:02] Tabla 'usuario_licencias' exportada (51 registros)
+[02-07-2026 17:30:02] Tabla 'usuarios' exportada (10 registros)
+[02-07-2026 17:30:02] ✓ SQL creado: backup_gestor_activosdb_02-07-2026_17-30-02.sql (48.97 KB)
+[02-07-2026 17:30:02] Tabla 'activos' exportada a CSV
+[02-07-2026 17:30:02] Tabla 'activos_archivos' exportada a CSV
+[02-07-2026 17:30:02] Tabla 'activos_desperfectos' exportada a CSV
+[02-07-2026 17:30:02] Tabla 'cuentas_asociadas' exportada a CSV
+[02-07-2026 17:30:02] Tabla 'desperfectos' exportada a CSV
+[02-07-2026 17:30:02] Tabla 'tabletas' exportada a CSV
+[02-07-2026 17:30:02] Tabla 'tipos_licencia' exportada a CSV
+[02-07-2026 17:30:02] Tabla 'usuario_licencias' exportada a CSV
+[02-07-2026 17:30:02] Tabla 'usuarios' exportada a CSV
+[02-07-2026 17:30:02] ✓ CSV creado: backup_gestor_activosdb_02-07-2026_17-30-02.csv (28.56 KB)
+[02-07-2026 17:30:02] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[02-07-2026 17:30:02] ================================
+
+[08-07-2026 16:45:35] === INICIANDO BACKUP ===
+[08-07-2026 16:45:35] Encontradas 9 tablas para exportar
+[08-07-2026 16:45:35] Tabla 'activos' exportada (39 registros)
+[08-07-2026 16:45:35] Tabla 'activos_archivos' exportada (23 registros)
+[08-07-2026 16:45:35] Tabla 'activos_desperfectos' exportada (6 registros)
+[08-07-2026 16:45:35] Tabla 'cuentas_asociadas' exportada (12 registros)
+[08-07-2026 16:45:35] Tabla 'desperfectos' exportada (14 registros)
+[08-07-2026 16:45:35] Tabla 'tabletas' exportada (103 registros)
+[08-07-2026 16:45:35] Tabla 'tipos_licencia' exportada (15 registros)
+[08-07-2026 16:45:35] Tabla 'usuario_licencias' exportada (51 registros)
+[08-07-2026 16:45:35] Tabla 'usuarios' exportada (10 registros)
+[08-07-2026 16:45:35] ✓ SQL creado: backup_gestor_activosdb_08-07-2026_16-45-35.sql (48.97 KB)
+[08-07-2026 16:45:35] Tabla 'activos' exportada a CSV
+[08-07-2026 16:45:35] Tabla 'activos_archivos' exportada a CSV
+[08-07-2026 16:45:35] Tabla 'activos_desperfectos' exportada a CSV
+[08-07-2026 16:45:35] Tabla 'cuentas_asociadas' exportada a CSV
+[08-07-2026 16:45:35] Tabla 'desperfectos' exportada a CSV
+[08-07-2026 16:45:35] Tabla 'tabletas' exportada a CSV
+[08-07-2026 16:45:35] Tabla 'tipos_licencia' exportada a CSV
+[08-07-2026 16:45:35] Tabla 'usuario_licencias' exportada a CSV
+[08-07-2026 16:45:35] Tabla 'usuarios' exportada a CSV
+[08-07-2026 16:45:35] ✓ CSV creado: backup_gestor_activosdb_08-07-2026_16-45-35.csv (28.56 KB)
+[08-07-2026 16:45:35] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[08-07-2026 16:45:35] ================================
+
+[08-07-2026 17:30:01] === INICIANDO BACKUP ===
+[08-07-2026 17:30:01] Encontradas 9 tablas para exportar
+[08-07-2026 17:30:01] Tabla 'activos' exportada (39 registros)
+[08-07-2026 17:30:01] Tabla 'activos_archivos' exportada (23 registros)
+[08-07-2026 17:30:01] Tabla 'activos_desperfectos' exportada (6 registros)
+[08-07-2026 17:30:01] Tabla 'cuentas_asociadas' exportada (12 registros)
+[08-07-2026 17:30:01] Tabla 'desperfectos' exportada (14 registros)
+[08-07-2026 17:30:01] Tabla 'tabletas' exportada (103 registros)
+[08-07-2026 17:30:01] Tabla 'tipos_licencia' exportada (15 registros)
+[08-07-2026 17:30:01] Tabla 'usuario_licencias' exportada (51 registros)
+[08-07-2026 17:30:01] Tabla 'usuarios' exportada (10 registros)
+[08-07-2026 17:30:01] ✓ SQL creado: backup_gestor_activosdb_08-07-2026_17-30-01.sql (48.97 KB)
+[08-07-2026 17:30:01] Tabla 'activos' exportada a CSV
+[08-07-2026 17:30:01] Tabla 'activos_archivos' exportada a CSV
+[08-07-2026 17:30:01] Tabla 'activos_desperfectos' exportada a CSV
+[08-07-2026 17:30:01] Tabla 'cuentas_asociadas' exportada a CSV
+[08-07-2026 17:30:01] Tabla 'desperfectos' exportada a CSV
+[08-07-2026 17:30:01] Tabla 'tabletas' exportada a CSV
+[08-07-2026 17:30:01] Tabla 'tipos_licencia' exportada a CSV
+[08-07-2026 17:30:01] Tabla 'usuario_licencias' exportada a CSV
+[08-07-2026 17:30:01] Tabla 'usuarios' exportada a CSV
+[08-07-2026 17:30:01] ✓ CSV creado: backup_gestor_activosdb_08-07-2026_17-30-01.csv (28.56 KB)
+[08-07-2026 17:30:01] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[08-07-2026 17:30:01] ================================
+
+[14-07-2026 17:21:56] === INICIANDO BACKUP ===
+[14-07-2026 17:21:56] Encontradas 9 tablas para exportar
+[14-07-2026 17:21:56] Tabla 'activos' exportada (39 registros)
+[14-07-2026 17:21:56] Tabla 'activos_archivos' exportada (23 registros)
+[14-07-2026 17:21:56] Tabla 'activos_desperfectos' exportada (6 registros)
+[14-07-2026 17:21:56] Tabla 'cuentas_asociadas' exportada (12 registros)
+[14-07-2026 17:21:56] Tabla 'desperfectos' exportada (14 registros)
+[14-07-2026 17:21:56] Tabla 'tabletas' exportada (103 registros)
+[14-07-2026 17:21:56] Tabla 'tipos_licencia' exportada (15 registros)
+[14-07-2026 17:21:56] Tabla 'usuario_licencias' exportada (51 registros)
+[14-07-2026 17:21:56] Tabla 'usuarios' exportada (10 registros)
+[14-07-2026 17:21:57] ✓ SQL creado: backup_gestor_activosdb_14-07-2026_17-21-56.sql (48.97 KB)
+[14-07-2026 17:21:57] Tabla 'activos' exportada a CSV
+[14-07-2026 17:21:57] Tabla 'activos_archivos' exportada a CSV
+[14-07-2026 17:21:57] Tabla 'activos_desperfectos' exportada a CSV
+[14-07-2026 17:21:57] Tabla 'cuentas_asociadas' exportada a CSV
+[14-07-2026 17:21:57] Tabla 'desperfectos' exportada a CSV
+[14-07-2026 17:21:57] Tabla 'tabletas' exportada a CSV
+[14-07-2026 17:21:57] Tabla 'tipos_licencia' exportada a CSV
+[14-07-2026 17:21:57] Tabla 'usuario_licencias' exportada a CSV
+[14-07-2026 17:21:57] Tabla 'usuarios' exportada a CSV
+[14-07-2026 17:21:57] ✓ CSV creado: backup_gestor_activosdb_14-07-2026_17-21-56.csv (28.56 KB)
+[14-07-2026 17:21:57] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[14-07-2026 17:21:57] ================================
+
+[14-07-2026 17:30:02] === INICIANDO BACKUP ===
+[14-07-2026 17:30:02] Encontradas 9 tablas para exportar
+[14-07-2026 17:30:02] Tabla 'activos' exportada (39 registros)
+[14-07-2026 17:30:02] Tabla 'activos_archivos' exportada (23 registros)
+[14-07-2026 17:30:02] Tabla 'activos_desperfectos' exportada (6 registros)
+[14-07-2026 17:30:02] Tabla 'cuentas_asociadas' exportada (12 registros)
+[14-07-2026 17:30:02] Tabla 'desperfectos' exportada (14 registros)
+[14-07-2026 17:30:02] Tabla 'tabletas' exportada (103 registros)
+[14-07-2026 17:30:02] Tabla 'tipos_licencia' exportada (15 registros)
+[14-07-2026 17:30:02] Tabla 'usuario_licencias' exportada (51 registros)
+[14-07-2026 17:30:02] Tabla 'usuarios' exportada (10 registros)
+[14-07-2026 17:30:02] ✓ SQL creado: backup_gestor_activosdb_14-07-2026_17-30-02.sql (48.97 KB)
+[14-07-2026 17:30:02] Tabla 'activos' exportada a CSV
+[14-07-2026 17:30:02] Tabla 'activos_archivos' exportada a CSV
+[14-07-2026 17:30:02] Tabla 'activos_desperfectos' exportada a CSV
+[14-07-2026 17:30:02] Tabla 'cuentas_asociadas' exportada a CSV
+[14-07-2026 17:30:02] Tabla 'desperfectos' exportada a CSV
+[14-07-2026 17:30:02] Tabla 'tabletas' exportada a CSV
+[14-07-2026 17:30:02] Tabla 'tipos_licencia' exportada a CSV
+[14-07-2026 17:30:02] Tabla 'usuario_licencias' exportada a CSV
+[14-07-2026 17:30:02] Tabla 'usuarios' exportada a CSV
+[14-07-2026 17:30:02] ✓ CSV creado: backup_gestor_activosdb_14-07-2026_17-30-02.csv (28.56 KB)
+[14-07-2026 17:30:02] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[14-07-2026 17:30:02] ================================
+
+[19-07-2026 16:42:45] === INICIANDO BACKUP ===
+[19-07-2026 16:42:45] Encontradas 9 tablas para exportar
+[19-07-2026 16:42:45] Tabla 'activos' exportada (39 registros)
+[19-07-2026 16:42:45] Tabla 'activos_archivos' exportada (23 registros)
+[19-07-2026 16:42:45] Tabla 'activos_desperfectos' exportada (6 registros)
+[19-07-2026 16:42:45] Tabla 'cuentas_asociadas' exportada (12 registros)
+[19-07-2026 16:42:45] Tabla 'desperfectos' exportada (14 registros)
+[19-07-2026 16:42:45] Tabla 'tabletas' exportada (103 registros)
+[19-07-2026 16:42:45] Tabla 'tipos_licencia' exportada (15 registros)
+[19-07-2026 16:42:45] Tabla 'usuario_licencias' exportada (51 registros)
+[19-07-2026 16:42:46] Tabla 'usuarios' exportada (10 registros)
+[19-07-2026 16:42:46] ✓ SQL creado: backup_gestor_activosdb_19-07-2026_16-42-45.sql (48.97 KB)
+[19-07-2026 16:42:46] Tabla 'activos' exportada a CSV
+[19-07-2026 16:42:46] Tabla 'activos_archivos' exportada a CSV
+[19-07-2026 16:42:46] Tabla 'activos_desperfectos' exportada a CSV
+[19-07-2026 16:42:46] Tabla 'cuentas_asociadas' exportada a CSV
+[19-07-2026 16:42:46] Tabla 'desperfectos' exportada a CSV
+[19-07-2026 16:42:46] Tabla 'tabletas' exportada a CSV
+[19-07-2026 16:42:46] Tabla 'tipos_licencia' exportada a CSV
+[19-07-2026 16:42:46] Tabla 'usuario_licencias' exportada a CSV
+[19-07-2026 16:42:46] Tabla 'usuarios' exportada a CSV
+[19-07-2026 16:42:46] ✓ CSV creado: backup_gestor_activosdb_19-07-2026_16-42-45.csv (28.56 KB)
+[19-07-2026 16:42:46] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[19-07-2026 16:42:46] ================================
+
+[21-07-2026 17:21:01] === INICIANDO BACKUP ===
+[21-07-2026 17:21:01] Encontradas 9 tablas para exportar
+[21-07-2026 17:21:01] Tabla 'activos' exportada (39 registros)
+[21-07-2026 17:21:01] Tabla 'activos_archivos' exportada (23 registros)
+[21-07-2026 17:21:01] Tabla 'activos_desperfectos' exportada (6 registros)
+[21-07-2026 17:21:01] Tabla 'cuentas_asociadas' exportada (12 registros)
+[21-07-2026 17:21:01] Tabla 'desperfectos' exportada (14 registros)
+[21-07-2026 17:21:01] Tabla 'tabletas' exportada (103 registros)
+[21-07-2026 17:21:01] Tabla 'tipos_licencia' exportada (15 registros)
+[21-07-2026 17:21:01] Tabla 'usuario_licencias' exportada (51 registros)
+[21-07-2026 17:21:01] Tabla 'usuarios' exportada (10 registros)
+[21-07-2026 17:21:01] ✓ SQL creado: backup_gestor_activosdb_21-07-2026_17-21-01.sql (48.97 KB)
+[21-07-2026 17:21:01] Tabla 'activos' exportada a CSV
+[21-07-2026 17:21:01] Tabla 'activos_archivos' exportada a CSV
+[21-07-2026 17:21:01] Tabla 'activos_desperfectos' exportada a CSV
+[21-07-2026 17:21:01] Tabla 'cuentas_asociadas' exportada a CSV
+[21-07-2026 17:21:01] Tabla 'desperfectos' exportada a CSV
+[21-07-2026 17:21:01] Tabla 'tabletas' exportada a CSV
+[21-07-2026 17:21:01] Tabla 'tipos_licencia' exportada a CSV
+[21-07-2026 17:21:01] Tabla 'usuario_licencias' exportada a CSV
+[21-07-2026 17:21:01] Tabla 'usuarios' exportada a CSV
+[21-07-2026 17:21:01] ✓ CSV creado: backup_gestor_activosdb_21-07-2026_17-21-01.csv (28.56 KB)
+[21-07-2026 17:21:01] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[21-07-2026 17:21:01] ================================
+
+[24-07-2026 20:04:36] === INICIANDO BACKUP ===
+[24-07-2026 20:04:36] Encontradas 9 tablas para exportar
+[24-07-2026 20:04:36] Tabla 'activos' exportada (39 registros)
+[24-07-2026 20:04:36] Tabla 'activos_archivos' exportada (23 registros)
+[24-07-2026 20:04:36] Tabla 'activos_desperfectos' exportada (6 registros)
+[24-07-2026 20:04:36] Tabla 'cuentas_asociadas' exportada (12 registros)
+[24-07-2026 20:04:36] Tabla 'desperfectos' exportada (14 registros)
+[24-07-2026 20:04:36] Tabla 'tabletas' exportada (103 registros)
+[24-07-2026 20:04:36] Tabla 'tipos_licencia' exportada (15 registros)
+[24-07-2026 20:04:36] Tabla 'usuario_licencias' exportada (51 registros)
+[24-07-2026 20:04:36] Tabla 'usuarios' exportada (10 registros)
+[24-07-2026 20:04:36] ✓ SQL creado: backup_gestor_activosdb_24-07-2026_20-04-36.sql (48.97 KB)
+[24-07-2026 20:04:36] Tabla 'activos' exportada a CSV
+[24-07-2026 20:04:36] Tabla 'activos_archivos' exportada a CSV
+[24-07-2026 20:04:36] Tabla 'activos_desperfectos' exportada a CSV
+[24-07-2026 20:04:36] Tabla 'cuentas_asociadas' exportada a CSV
+[24-07-2026 20:04:36] Tabla 'desperfectos' exportada a CSV
+[24-07-2026 20:04:36] Tabla 'tabletas' exportada a CSV
+[24-07-2026 20:04:36] Tabla 'tipos_licencia' exportada a CSV
+[24-07-2026 20:04:36] Tabla 'usuario_licencias' exportada a CSV
+[24-07-2026 20:04:36] Tabla 'usuarios' exportada a CSV
+[24-07-2026 20:04:36] ✓ CSV creado: backup_gestor_activosdb_24-07-2026_20-04-36.csv (28.56 KB)
+[24-07-2026 20:04:36] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[24-07-2026 20:04:36] ================================
+
+[28-07-2026 15:50:44] === INICIANDO BACKUP ===
+[28-07-2026 15:50:44] Encontradas 9 tablas para exportar
+[28-07-2026 15:50:44] Tabla 'activos' exportada (39 registros)
+[28-07-2026 15:50:44] Tabla 'activos_archivos' exportada (23 registros)
+[28-07-2026 15:50:44] Tabla 'activos_desperfectos' exportada (6 registros)
+[28-07-2026 15:50:44] Tabla 'cuentas_asociadas' exportada (12 registros)
+[28-07-2026 15:50:44] Tabla 'desperfectos' exportada (14 registros)
+[28-07-2026 15:50:44] Tabla 'tabletas' exportada (103 registros)
+[28-07-2026 15:50:44] Tabla 'tipos_licencia' exportada (15 registros)
+[28-07-2026 15:50:44] Tabla 'usuario_licencias' exportada (51 registros)
+[28-07-2026 15:50:44] Tabla 'usuarios' exportada (10 registros)
+[28-07-2026 15:50:44] ✓ SQL creado: backup_gestor_activosdb_28-07-2026_15-50-44.sql (48.97 KB)
+[28-07-2026 15:50:44] Tabla 'activos' exportada a CSV
+[28-07-2026 15:50:44] Tabla 'activos_archivos' exportada a CSV
+[28-07-2026 15:50:44] Tabla 'activos_desperfectos' exportada a CSV
+[28-07-2026 15:50:44] Tabla 'cuentas_asociadas' exportada a CSV
+[28-07-2026 15:50:44] Tabla 'desperfectos' exportada a CSV
+[28-07-2026 15:50:44] Tabla 'tabletas' exportada a CSV
+[28-07-2026 15:50:44] Tabla 'tipos_licencia' exportada a CSV
+[28-07-2026 15:50:44] Tabla 'usuario_licencias' exportada a CSV
+[28-07-2026 15:50:44] Tabla 'usuarios' exportada a CSV
+[28-07-2026 15:50:44] ✓ CSV creado: backup_gestor_activosdb_28-07-2026_15-50-44.csv (28.56 KB)
+[28-07-2026 15:50:44] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[28-07-2026 15:50:44] ================================
+
+[04-08-2026 16:04:29] === INICIANDO BACKUP ===
+[04-08-2026 16:04:29] Encontradas 9 tablas para exportar
+[04-08-2026 16:04:29] Tabla 'activos' exportada (39 registros)
+[04-08-2026 16:04:29] Tabla 'activos_archivos' exportada (23 registros)
+[04-08-2026 16:04:29] Tabla 'activos_desperfectos' exportada (6 registros)
+[04-08-2026 16:04:29] Tabla 'cuentas_asociadas' exportada (12 registros)
+[04-08-2026 16:04:29] Tabla 'desperfectos' exportada (14 registros)
+[04-08-2026 16:04:29] Tabla 'tabletas' exportada (103 registros)
+[04-08-2026 16:04:29] Tabla 'tipos_licencia' exportada (15 registros)
+[04-08-2026 16:04:29] Tabla 'usuario_licencias' exportada (51 registros)
+[04-08-2026 16:04:29] Tabla 'usuarios' exportada (10 registros)
+[04-08-2026 16:04:29] ✓ SQL creado: backup_gestor_activosdb_04-08-2026_16-04-29.sql (48.97 KB)
+[04-08-2026 16:04:29] Tabla 'activos' exportada a CSV
+[04-08-2026 16:04:29] Tabla 'activos_archivos' exportada a CSV
+[04-08-2026 16:04:29] Tabla 'activos_desperfectos' exportada a CSV
+[04-08-2026 16:04:29] Tabla 'cuentas_asociadas' exportada a CSV
+[04-08-2026 16:04:29] Tabla 'desperfectos' exportada a CSV
+[04-08-2026 16:04:29] Tabla 'tabletas' exportada a CSV
+[04-08-2026 16:04:29] Tabla 'tipos_licencia' exportada a CSV
+[04-08-2026 16:04:29] Tabla 'usuario_licencias' exportada a CSV
+[04-08-2026 16:04:29] Tabla 'usuarios' exportada a CSV
+[04-08-2026 16:04:29] ✓ CSV creado: backup_gestor_activosdb_04-08-2026_16-04-29.csv (28.56 KB)
+[04-08-2026 16:04:29] ✅ BACKUP COMPLETADO EXITOSAMENTE
+[04-08-2026 16:04:29] ================================
+
