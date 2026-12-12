@@ -1,0 +1,5 @@
+/assets/images/activos_img_pdf/*
+/backups/*
+
+!/assets/images/activos_img_pdf/.gitkeep
+!/backups/.gitkeep
